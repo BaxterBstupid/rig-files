@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+# fake ros2 for testing capture_raw.sh v1.1 (python: the real recorder installs its own SIGINT handler).
+# v1.1 of the fake: the bag is a REAL sqlite3 file with rosbag2's two tables, so the script's camera report has
+# something true to read. FAKE_CAM = steady | gap | <file.npy of arrival times>; FAKE_STORAGE = ok | empty.
+import os, sys, time, signal, sqlite3, random
+a = sys.argv[1:]; up = os.environ.get('FAKE_UP', '').split(); rec = os.environ.get('FAKE_REC', 'ok')
+if a[:1] == ['daemon']: sys.exit(0)
+if a[:2] == ['topic', 'echo']:
+    sys.exit(0 if a[-1] in up else 1)
+if a[:2] == ['topic', 'hz']:
+    if a[2] not in up: time.sleep(30); sys.exit(0)
+    while True:
+        print('average rate: 31.413', flush=True); print('\tmin: 0.03s max: 0.04s', flush=True); time.sleep(1)
+
+def cam_times():
+    mode = os.environ.get('FAKE_CAM', 'steady'); T0 = 1796237981.0; rnd = random.Random(3)
+    if mode.endswith('.npy'):
+        import numpy as np
+        return [float(x) for x in np.load(mode)]
+    t = []; x = T0 + 2.44; per = 1 / 31.46
+    while x < T0 + 60.0:
+        late = rnd.uniform(0.022, 0.045)
+        if mode == 'gap' and T0 + 29 < x < T0 + 33: step = 1 / 24.5            # the node falls behind ...
+        elif mode == 'gap' and T0 + 33 <= x < T0 + 35: step = 1 / 42.0          # ... and then catches up in a burst
+        else: step = per
+        t.append(x + late); x += step
+    return t
+
+if a[:2] == ['bag', 'record']:
+    out = a[3]
+    if rec == 'nostart': print('[ERROR] could not open storage'); sys.exit(1)
+    os.makedirs(out); db = os.path.join(out, os.path.basename(out) + '_0.db3')
+    c = sqlite3.connect(db)
+    c.execute("CREATE TABLE topics(id INTEGER PRIMARY KEY,name TEXT NOT NULL,type TEXT NOT NULL,serialization_format TEXT NOT NULL,offered_qos_profiles TEXT NOT NULL)")
+    c.execute("CREATE TABLE messages(id INTEGER PRIMARY KEY,topic_id INTEGER NOT NULL,timestamp INTEGER NOT NULL, data BLOB NOT NULL)")
+    c.execute("CREATE INDEX timestamp_idx ON messages (timestamp ASC)")
+    for i, n in enumerate(('/unilidar/cloud', '/unilidar/imu', '/camera/image_raw/compressed')):
+        c.execute("INSERT INTO topics VALUES(?,?,?,?,?)", (i + 1, n, 'x', 'cdr', ''))
+    T0 = 1796237981.0
+    rows = [(1, int((T0 + k / 12.0) * 1e9), b'c' * 2000) for k in range(720)] + [(2, int((T0 + k / 250.0) * 1e9), b'i' * 300) for k in range(15000)]
+    rows += [(3, int(x * 1e9), b'p' * 5000) for x in cam_times()]
+    rows.sort(key=lambda r: r[1])
+    c.executemany("INSERT INTO messages(topic_id,timestamp,data) VALUES(?,?,?)", rows); c.commit(); c.close()
+    def fin(*_):
+        if rec != 'nofinalize':
+            sid = '' if os.environ.get('FAKE_STORAGE') == 'empty' else 'sqlite3'
+            open(os.path.join(out, 'metadata.yaml'), 'w').write('rosbag2_bagfile_information:\n  version: 5\n  storage_identifier: %s\n  duration:\n    nanoseconds: 60000000000\n' % sid)
+        sys.exit(0)
+    if rec == 'hang': signal.signal(signal.SIGINT, signal.SIG_IGN)            # never closes the bag
+    elif rec == 'slowstart':                                                  # misses a signal sent in its first 3 s
+        signal.signal(signal.SIGINT, signal.SIG_IGN); time.sleep(3.0); signal.signal(signal.SIGINT, fin)
+    elif rec == 'once':                                                       # a SECOND signal spoils the bag
+        def first(*_):
+            def second(*_): os._exit(1)
+            signal.signal(signal.SIGINT, second); time.sleep(3.0); fin()
+        signal.signal(signal.SIGINT, first)
+    else: signal.signal(signal.SIGINT, fin)
+    while True: time.sleep(0.2)
+if a[:2] == ['bag', 'info']:
+    if os.environ.get('FAKE_INFO') == 'garbage': print('something unexpected'); sys.exit(0)
+    c = os.environ['FAKE_COUNTS'].split()
+    print(f"""
+Files:             x_0.db3
+Bag size:          1.2 GiB
+Storage id:        sqlite3
+Duration:          {os.environ.get('FAKE_DUR','60.0')}s
+Start:             Nov 29 2026 10:00:00.000 (1.000)
+Messages:          {sum(map(int, c))}
+Topic information: Topic: /unilidar/cloud | Type: sensor_msgs/msg/PointCloud2 | Count: {c[0]} | Serialization Format: cdr
+                   Topic: /unilidar/imu | Type: sensor_msgs/msg/Imu | Count: {c[1]} | Serialization Format: cdr
+                   Topic: /camera/image_raw/compressed | Type: sensor_msgs/msg/CompressedImage | Count: {c[2]} | Serialization Format: cdr""")
+    sys.exit(0)
+print('fake ros2: unhandled', a, file=sys.stderr); sys.exit(2)
