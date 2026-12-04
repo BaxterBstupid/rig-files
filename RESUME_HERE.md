@@ -1,3 +1,102 @@
+# RESUME HERE (written 2026-12-03 close) — one command first: the clap on 125927; then the checklist
+
+**Update 2026-12-03, later (read this before the entry below): the clap has been run and it worked.** See `MASTER_PENDING_2026-12-03b_clap_result.md`. On 125927 the photos are on the gyro's clock in two stretches (31.4593 photos per second; 3,505 of 3,584 timed; agreement within 4.9 ms). At +32.5 s the camera node had fallen about a second behind and about 7 photos were lost before it; the clock jumps 216 ms there and 79 photos around the break are left untimed. `clap.py` is now **v1.1** (stretches and breaks; md5 `a0110a8a23ac7491236b89540040b914`), on Shadow in `C:\rig\rs\tools`; the result is `C:\rig\rs\clap_125927_v11.json`. **The first action below is done. Checklist lines 1.1 and 1.2 are done. Next is line 1.3, mine: bundler v7**, reading photo times from the stretches in that file, leaving out untimed photos and the first seconds of the solve; then one command for the operator (1.4, re-bundle). In the Anaconda Prompt on Shadow there is no `Tee-Object`: save output with `> file 2>&1`.
+
+**Read first, in this order:** Master 20.13.89, layer XX: the header, XX-1 (the priorities and the checklist), XX-5 (the camera's clock), XX-9 (the clap), XX-14 (the first action and how to read it). Before any Jetson work: Masters 70 to 74 and `HUD_REVIEW_2026-12-02.md`.
+
+**State.** Jetson benched, **L2 off**. Shadow is up and holds `fusioncap_125927`, its solve and its cloud under `C:\rig\out\r125927\` (verified by MD5). The session reads and writes `C:\rig\rs` on Shadow directly. Nothing has been captured since 12-02. Nothing of the HUD has been changed; nothing new is blessed.
+
+**What was found on 12-03.** The camera node's time stamps count 1/30 s per photo while the camera delivers 31.41 photos per second. On 125927 they ran 7.3 s ahead of the Jetson's clock at the first photo and 12.6 s at the last. The LiDAR and the IMU are steady on the Jetson's clock. **No single time offset fixes this. `C:\rig\rs\rsbundle_125927_v6` is void; do not align it.** The answer chosen by the operator is the clap: photo times found from the motion itself (`clap.py` v1, tested on synthetic recordings only).
+
+**The first action** (Shadow, the `(rigstation)` window, not the SSH window; L2 off; read-only). If the prompt shows `(base)`: `conda activate rigstation` first.
+
+```
+python C:\rig\rs\tools\clap.py C:\rig\out\r125927\fusioncap_125927 --out C:\rig\rs\clap_125927.json | Tee-Object C:\rig\rs\clap_125927.txt
+```
+
+A minute or two. It saves `clap_125927.json`, `.npz` and `.txt` into `C:\rig\rs`; read them there with the device tools ("done" is enough from the operator). Expect about 31.41 photos per second, a stamp error near +7.2 s at the first photo and +12.5 s at the last, six parts agreeing within 10 ms, VERDICT CONSISTENT. How to read every line: Master 89 XX-14. If it is NOT CONSISTENT, fit again here from the `.npz` (`clap.py <file>.npz --from-cache`) before asking for another run.
+
+**The operator's three goals (12-03), and the order I recommend** (Master 89 XX-1; the full checklist with gates is there):
+
+1. **Phase 1, the clap on the sample we have** (Shadow, no rig): run it (1.1); read it (1.2); bundler v7 built here, taking photo times from `clap.json`, leaving out the first seconds of the solve, choosing photos where the rig turned least (1.3); re-bundle 125927 (1.4); the capped pass, align then `poses`, with RealityScan's rotations as a second witness for the times (1.5). No meshing, cleaning or honing on 125927.
+2. **Phase 2, the HUD for a sample by touch** (alongside Phase 1): the three questions open since 12-02, with my defaults if unanswered (2.1); one read-only fingerprint command on the Jetson, compared with the repository's copies in Master 89 XX-7 (2.2); Tier 1 of the HUD review built and tested here (2.3); installed one self-checking line per turn (2.4); the benched trial with the keyboard untouched (2.5). The single camera-first face waits until after the first rigged sample.
+3. **Phase 3, the rigged sample**: Jetson on the rig, cable straight in, mirror covered, white balance Manual; **more light** (the operator, 12-03: "I can add more light in the next sample for sure"), shutter by eye on the pad; capture by touch, Golden method, turning slowly; solve; the clap; bundler v7; align.
+4. **Phase 4, what is left of the smear**, measured part by part on the new sample; per-photo matching to the LiDAR surface; mesh; the eye.
+
+**The smear is three things** (Master 89 XX-1.3): (a) blur inside a photo = slow turning times shutter time, cured by a shorter shutter and slower turning, which is where more light helps; (b) colour laid in the wrong place because the photo has the pose of another moment, cured by the clap; (c) about 1° of attitude wander in the solve plus cloud noise, cured by per-photo matching and the cloud cleaner, which exist.
+
+**Parked, not to be re-opened without the operator:** the sync light; the hardware trigger; changing the camera node's stamps (the clap reads its frame count); the isolation head (it stays on); Point-LIO settings for the start-up transient; whether the 09-25 "backlog" was this same fault; the form of a live odometry meter.
+
+**Corrections to carry.** GitHub **is** reachable: plain `git clone https://github.com/BaxterBstupid/rig-files` works from these sessions (public repository; the GitHub tool's login and the API do not). The repository holds files the project lacks, among them the HUD scripts and the camera notes of 09-05/06. Leave out the first seconds of every solve downstream (start-up transient, about 2 s). The −0.308 s offset belongs to the old raw camera path only.
+
+**The project's knowledge store** has room for about one more Master after 89 (Master 89 XX-16). Masters 79, 81, 82 and 84 to 88 are also in GitHub and are each contained whole in 89; removing some of those copies from the project would free the room. The operator's decision; nothing was removed.
+
+**Rules that bit today.** Test a claim about access before repeating it. A time stamp is not a time until checked against another clock. Every command names its machine and its window. PowerShell takes no `&&`. Save a command's output where the session can read it. A tool that loops must be shown unable to loop for ever before it is handed over. One command per turn. L2 off until a clear command. Image settings are the operator's, by eye.
+
+---
+*Previous RESUME entries follow as written.*
+
+# RESUME HERE (written 2026-12-02 close) — one command first: the odometry check, v1.1
+
+**Read first, in this order:** Master 20.13.88 (layer XIX: header, XIX-0, XIX-4.5a, XIX-8, XIX-9), then `HUD_REVIEW_2026-12-02.md` and `ODOMETRY_STATUS_2026-12-02.md` if the session goes on to the HUD. Before any Jetson work beyond the first command: Masters 70 to 74.
+
+**State.** Jetson benched, **L2 off**. The dry run of 12-02 worked end to end: `fusioncap_125927` on the SSD (116.56 s, full rates), solved offline, top-down passed the operator's eye. Shadow was still down at last word. Nothing of the HUD has been changed; nothing new is blessed.
+
+**The first action** (Jetson terminal, L2 off, read-only). Operator, 12-02: "Lets start with this script next session."
+
+Give the operator, in one code block and unchanged, the single line stored in the project as **`claude/odom_check_v11_install_line.txt`** (7,213 characters; file md5 `cb6fc37b467cbe037a350e1404033253`). Read it with `project_read`; do not retype or rebuild it. It installs `~/odom_check.py` v1.1 (md5 `4e52119c62f2c56fdc3019b6061cda78`), prints "PASS odom_check.py v1.1 installed", runs it on `/mnt/rigdata/resolve_fusioncap_125927_stock`, and saves `~/Desktop/odom_check_125927_v11.txt`. The operator pastes the output.
+
+**Why.** Version 1 found no holes and good short-term rotation (0.35°), but during the 14 s standstill at the start the solve moved 30 cm and turned 12.7° while the gyro read still. Either the solve jumped or wandered at start-up, or the rig really moved slowly and v1 hid it. v1.1 tells the two apart. How to read its output: Master 88 XIX-9.
+
+**Ask with it** (one question): in the first seconds after the capture was started on 12-02, was the rig already held, or still being picked up or settled?
+
+**Do not** declare odometry solved, or design the odometry meter, before that result is read.
+
+**After it, in order** (Master 88 XIX-8):
+1. Read the result; decide what the start-up finding means.
+2. One read-only gather on the Jetson: `~/rig_stop.sh`, `~/rig_start.sh`, `~/reset_odom.sh`, and the screen's resolution.
+3. The operator's choices, asked on 12-02 and not yet answered: a true-size mock-up of the single camera-first face for the Waveshare; the form of the meter when there is no live solve; how a capture was stopped on the rig before.
+4. Build and test here, then onto the Jetson one self-checking line at a time: the five script changes (HUD review section 5, Tier 1) and the face.
+5. A benched trial with the keyboard untouched, before the rig.
+6. Shadow when it is back: transfer, zip 11-29b, `rosbags`, one capped pass of 125927.
+
+**What the operator settled on 12-02.** The camera leads the LiDAR; the HUD follows from that. On the pad, Hue, Sharpness, Backlight and Powerline go to a second page. The odometry meter is to be integrated, after odometry is confirmed.
+
+**Rules that bit today.** Read the thing before advising on it. A check must not take its reference from the period it is testing. One command per turn. L2 off until a clear command. Files onto the Jetson only as a self-checking line tested here first. Image settings are the operator's, by eye.
+
+---
+*Previous RESUME entries follow as written.*
+
+# RESUME HERE (written 2026-12-01) — the dry run, on the bench, is next
+
+**Read first, in this order:** Master 20.13.87 (layer XVIII), then Masters 70 to 74 (triad, camera gates, pad, profile), then `SAMPLE_METHODS_REVIEW_2026-12-01.md`. The method for the sample is settled there. **Do not redesign it, and do not diagnose from scratch before checking the Masters.**
+
+**State.** Jetson benched, L2 off. Rig Check green (11-29). `~/capture_raw.sh` v1 installed, never run on live sensors. Camera pad works: picture, save and load proven today. **No camera profile is active** (the test one is set aside as `~/arducam_profile.json.test_20261201`). Shadow is down until 12-02. No capture is on record since late September.
+
+**Before anything:** camera cable straight into the Jetson, **no 8 ft extension** (the extension is today's "no camera feed"; Master 73 V-B). If the camera is ever silent again: `~/cam_preflight_gate.sh` first, then `journalctl -k -n 20 --no-pager`.
+
+**The dry run** (60–90 s; one command per turn; chat on the phone from step 3):
+1. `~/camctl_launch.sh` → shutter and white balance by eye → Lock for capture → Save profile → close the pad.
+2. `cat ~/arducam_profile.json`
+3. Chat to the phone; close every browser on the Jetson.
+4. Power the L2; wait 15 s.
+5. Terminal A: `~/rig_start_compressed.sh` (leave running). Expect "COMPRESSED BRINGUP DONE".
+6. Terminal B: `~/capture_raw.sh`. After "MOVE NOW": tip down, tip up, a short slow walk within cable reach, back to the start, still 15 s.
+7. **One** Ctrl-C in terminal B. Expect "STOP 4/4: SUCCESS" and rates near 12 / 251 / 27 Hz.
+8. Stop Rig, then **L2 off**.
+9. `grep storage_identifier /mnt/rigdata/fusioncap_<stamp>/metadata.yaml`
+10. Nothing else running: `~/resolve_pointlio_v2.sh /mnt/rigdata/fusioncap_<stamp> stock 0.5`
+11. On 12-02 with Shadow: transfer, sharpness, time offset, top-down for the eye.
+
+**If a step fails:** stop, paste or photograph what it printed, L2 off. The failure is the finding.
+
+**After the dry run:** corrected capture card and `capture_raw.sh` v1.1 (owed by me); capture slot pointed at the raw script for touch start; mirror cover; Jetson back on the rig; then the room sample in two short passes.
+
+**Rules that bit today.** Read the Masters before acting on a surprise (Master 68, P4). One command per turn. No browser on the Jetson during a capture. Files onto the Jetson as a self-checking line, never a download.
+
+---
+*Previous RESUME entries follow as written.*
+
 # RESUME HERE (written 2026-11-29 night close) — the Jetson is prepared; next: camera pad test, then the capture
 
 **Read first:** Master 20.13.86 (layer XVII), then the capture plan `CAPTURE_PLAN_same_room_2026-11-29.md`.
