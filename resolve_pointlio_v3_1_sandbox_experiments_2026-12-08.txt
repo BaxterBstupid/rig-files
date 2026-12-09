@@ -1,0 +1,138 @@
+resolve_pointlio_v3_1.sh in the sandbox, 2026-12-08, on the real recording fusioncap_121134 (1,024 scans, 85.2 s); 2 processor cores; replay at half speed.
+Beside it: a listener BUILT LIKE the Rig Face's feed (same language, topics and QoS; about 200 ms of work in each half second). It is not the face.
+Each arrangement ran ONCE. One line (poses per solved scan) was added to the script after these runs.
+
+==================== E1_all ====================
+=== MODE stock -> launch mapping_unilidar_l2.launch.py
+                'use_imu_as_input': False,  # Change to True to use IMU as input of Point-LIO
+                'init_map_size': 10,
+                'filter_size_surf': 0.1,  # Options: 0.5, 0.3, 0.2, 0.15, 0.1
+                'filter_size_map': 0.1,  # Options: 0.5, 0.3, 0.15, 0.1
+=== Clean slate ===
+=== Launching Point-LIO offline (mapping_unilidar_l2.launch.py, rviz:=false) -> /home/claude/v3/exp/out_E1_all/resolve_fusioncap_121134_stock_pointlio.log
+=== Replaying fusioncap_121134 at rate 0.5 (cloud + imu only) ===
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796771712.905280384] [rosbag2_storage]: Opened database '/home/claude/bags/fusioncap_121134/fusioncap_121134_0.db3' for READ_ONLY.
+[INFO] [1796771712.954535416] [rosbag2_player]: Set rate to 0.5
+[INFO] [1796771713.404744617] [rosbag2_storage]: Opened database '/home/claude/bags/fusioncap_121134/fusioncap_121134_0.db3' for READ_ONLY.
+=== Replay finished; letting Point-LIO drain its buffer (15 s) ===
+--- init line (from log) ---
+[pointlio_mapping-1] [INFO] [1796771725.780068787] [laserMapping]: IMU Initializing: 100.0 %
+--- warnings (count) ---
+0
+=== STOP 1/3: stopping the odom recorder ===
+=== STOP 2/3: SIGINT to Point-LIO group; waiting for the PCD save ===
+=== STOP 3/3: verifying the PCD saved FRESH ===
+run: 2026-12-08 17:18:22   script: resolve_pointlio v3.1   recording: fusioncap_121134   mode: stock   rate: 0.5   tag: none   beside other rig programs: no
+=== COUNT: scans the solve holds against scans recorded ===
+   scans recorded: 1024   scans the solve holds: 949   (92.6 %)   poses recorded: 1706124 (taken without the delivery guarantee)
+   cloud: /home/claude/v3/exp/out_E1_all/resolve_fusioncap_121134_stock_scans.pcd  (58413853 bytes, md5 e91c41efb71da59b3d92791b5d5058a7)
+=== !!! FAILED: THE SOLVE HOLDS ONLY 949 OF 1024 SCANS (needed 95 %) !!! ===
+   The cloud and the folder are kept as evidence. DO NOT PASS THIS SOLVE ON.
+   PCD  [kept]  /home/claude/v3/exp/out_E1_all/resolve_fusioncap_121134_stock_scans.pcd
+   ODOM [kept]  /home/claude/v3/exp/out_E1_all/resolve_fusioncap_121134_stock
+script exit 1
+{"t": 205.7, "cloud": 1012, "imu": 20813, "reg": 884, "pose": 178170, "room": 426012}
+52.3 00:01:50
+DONE
+--- solve_check v1.1 ---
+=== solve_check v1.1
+      raw bag: /home/claude/bags/fusioncap_121134
+      solve:   exp/out_E1_all/resolve_fusioncap_121134_stock
+PASS  1 scans     949 solved of the 948 recorded between the first and the last solved scan (100.0%); needed 98%   [949 of all 1024 recorded]
+FAIL  2 start     the first solved scan is 6.32 s into the recording; allowed 3.00 s
+PASS  3 end       the last solved scan is 0.00 s before the end of the 85.2 s recording; allowed 1.00 s
+PASS  4 inside    longest stretch with no solved scan, between the first and the last, 0.08 s; allowed 0.50 s
+FAIL  5 poses     1706124 poses; first 6.24 s in (allowed 3.00), last 0.00 s before the end (allowed 1.00), longest gap 0.07 s (allowed 0.50)
+PASS  6 pace      a solved scan every 0.16 s early in the run, every 0.16 s late (1.0x); allowed 3x
+PASS  7 cloud     resolve_fusioncap_121134_stock_scans.pcd holds 1825425 points, 1783 per recorded scan; needed 1500
+SOLVE CHECK FAILED: 2 FAIL line(s). Do not pass this solve on.
+
+==================== E2_nopose ====================
+=== MODE stock -> launch mapping_unilidar_l2.launch.py
+                'use_imu_as_input': False,  # Change to True to use IMU as input of Point-LIO
+                'init_map_size': 10,
+                'filter_size_surf': 0.1,  # Options: 0.5, 0.3, 0.2, 0.15, 0.1
+                'filter_size_map': 0.1,  # Options: 0.5, 0.3, 0.15, 0.1
+=== Clean slate ===
+=== Launching Point-LIO offline (mapping_unilidar_l2.launch.py, rviz:=false) -> /home/claude/v3/exp/out_E2_nopose/resolve_fusioncap_121134_stock_pointlio.log
+=== Replaying fusioncap_121134 at rate 0.5 (cloud + imu only) ===
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796771940.004565900] [rosbag2_storage]: Opened database '/home/claude/bags/fusioncap_121134/fusioncap_121134_0.db3' for READ_ONLY.
+[INFO] [1796771940.004621744] [rosbag2_player]: Set rate to 0.5
+[INFO] [1796771940.008982078] [rosbag2_storage]: Opened database '/home/claude/bags/fusioncap_121134/fusioncap_121134_0.db3' for READ_ONLY.
+=== Replay finished; letting Point-LIO drain its buffer (15 s) ===
+--- init line (from log) ---
+[pointlio_mapping-1] [INFO] [1796771942.561369731] [laserMapping]: IMU Initializing: 100.0 %
+--- warnings (count) ---
+0
+=== STOP 1/3: stopping the odom recorder ===
+=== STOP 2/3: SIGINT to Point-LIO group; waiting for the PCD save ===
+=== STOP 3/3: verifying the PCD saved FRESH ===
+run: 2026-12-08 17:22:08   script: resolve_pointlio v3.1   recording: fusioncap_121134   mode: stock   rate: 0.5   tag: none   beside other rig programs: no
+=== COUNT: scans the solve holds against scans recorded ===
+   scans recorded: 1024   scans the solve holds: 1008   (98.4 %)   poses recorded: 1853930 (taken without the delivery guarantee)
+   cloud: /home/claude/v3/exp/out_E2_nopose/resolve_fusioncap_121134_stock_scans.pcd  (61779485 bytes, md5 b41b68641bfe715c58a51e0fd2667f64)
+=== SUCCESS: the solve holds 1008 of 1024 scans (needed 95 %) ===
+   PCD  [ok]  /home/claude/v3/exp/out_E2_nopose/resolve_fusioncap_121134_stock_scans.pcd
+   ODOM [ok]  /home/claude/v3/exp/out_E2_nopose/resolve_fusioncap_121134_stock
+   The solve check on Shadow (step 9) is still the judge.
+script exit 0
+{"t": 200.8, "cloud": 1006, "imu": 20890, "reg": 1006, "pose": 0, "room": 481723}
+37.2 00:01:14
+DONE
+--- solve_check v1.1 ---
+=== solve_check v1.1
+      raw bag: /home/claude/bags/fusioncap_121134
+      solve:   exp/out_E2_nopose/resolve_fusioncap_121134_stock
+PASS  1 scans     1008 solved of the 1007 recorded between the first and the last solved scan (100.0%); needed 98%   [1008 of all 1024 recorded]
+PASS  2 start     the first solved scan is 1.41 s into the recording; allowed 3.00 s
+PASS  3 end       the last solved scan is 0.00 s before the end of the 85.2 s recording; allowed 1.00 s
+PASS  4 inside    longest stretch with no solved scan, between the first and the last, 0.08 s; allowed 0.50 s
+PASS  5 poses     1853930 poses; first 1.33 s in (allowed 3.00), last 0.00 s before the end (allowed 1.00), longest gap 0.07 s (allowed 0.50)
+PASS  6 pace      a solved scan every 0.17 s early in the run, every 0.17 s late (1.0x); allowed 3x
+PASS  7 cloud     resolve_fusioncap_121134_stock_scans.pcd holds 1930601 points, 1885 per recorded scan; needed 1500
+SOLVE CHECK PASSED: every line PASS
+
+==================== E3_poseonly ====================
+=== MODE stock -> launch mapping_unilidar_l2.launch.py
+                'use_imu_as_input': False,  # Change to True to use IMU as input of Point-LIO
+                'init_map_size': 10,
+                'filter_size_surf': 0.1,  # Options: 0.5, 0.3, 0.2, 0.15, 0.1
+                'filter_size_map': 0.1,  # Options: 0.5, 0.3, 0.15, 0.1
+=== Clean slate ===
+=== Launching Point-LIO offline (mapping_unilidar_l2.launch.py, rviz:=false) -> /home/claude/v3/exp/out_E3_poseonly/resolve_fusioncap_121134_stock_pointlio.log
+=== Replaying fusioncap_121134 at rate 0.5 (cloud + imu only) ===
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796772145.436642353] [rosbag2_storage]: Opened database '/home/claude/bags/fusioncap_121134/fusioncap_121134_0.db3' for READ_ONLY.
+[INFO] [1796772145.436747454] [rosbag2_player]: Set rate to 0.5
+[INFO] [1796772145.445203676] [rosbag2_storage]: Opened database '/home/claude/bags/fusioncap_121134/fusioncap_121134_0.db3' for READ_ONLY.
+=== Replay finished; letting Point-LIO drain its buffer (15 s) ===
+--- init line (from log) ---
+[pointlio_mapping-1] [INFO] [1796772147.997566575] [laserMapping]: IMU Initializing: 100.0 %
+--- warnings (count) ---
+0
+=== STOP 1/3: stopping the odom recorder ===
+=== STOP 2/3: SIGINT to Point-LIO group; waiting for the PCD save ===
+=== STOP 3/3: verifying the PCD saved FRESH ===
+run: 2026-12-08 17:25:33   script: resolve_pointlio v3.1   recording: fusioncap_121134   mode: stock   rate: 0.5   tag: none   beside other rig programs: no
+=== COUNT: scans the solve holds against scans recorded ===
+   scans recorded: 1024   scans the solve holds: 1008   (98.4 %)   poses recorded: 1785029 (taken without the delivery guarantee)
+   cloud: /home/claude/v3/exp/out_E3_poseonly/resolve_fusioncap_121134_stock_scans.pcd  (61779485 bytes, md5 6c05492db3be6665812474887a702611)
+=== SUCCESS: the solve holds 1008 of 1024 scans (needed 95 %) ===
+   PCD  [ok]  /home/claude/v3/exp/out_E3_poseonly/resolve_fusioncap_121134_stock_scans.pcd
+   ODOM [ok]  /home/claude/v3/exp/out_E3_poseonly/resolve_fusioncap_121134_stock
+   The solve check on Shadow (step 9) is still the judge.
+script exit 0
+{"t": 201.1, "cloud": 0, "imu": 0, "reg": 0, "pose": 206914, "room": 0}
+54.1 00:01:49
+DONE
+--- solve_check v1.1 ---
+=== solve_check v1.1
+      raw bag: /home/claude/bags/fusioncap_121134
+      solve:   exp/out_E3_poseonly/resolve_fusioncap_121134_stock
+PASS  1 scans     1008 solved of the 1007 recorded between the first and the last solved scan (100.0%); needed 98%   [1008 of all 1024 recorded]
+PASS  2 start     the first solved scan is 1.41 s into the recording; allowed 3.00 s
+PASS  3 end       the last solved scan is 0.00 s before the end of the 85.2 s recording; allowed 1.00 s
+PASS  4 inside    longest stretch with no solved scan, between the first and the last, 0.08 s; allowed 0.50 s
+PASS  5 poses     1785029 poses; first 1.33 s in (allowed 3.00), last 0.00 s before the end (allowed 1.00), longest gap 0.15 s (allowed 0.50)
+PASS  6 pace      a solved scan every 0.16 s early in the run, every 0.16 s late (1.0x); allowed 3x
+PASS  7 cloud     resolve_fusioncap_121134_stock_scans.pcd holds 1930601 points, 1885 per recorded scan; needed 1500
+SOLVE CHECK PASSED: every line PASS
