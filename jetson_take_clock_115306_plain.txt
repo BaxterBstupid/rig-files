@@ -1,0 +1,52 @@
+Thu Dec 10 12:01:10 PM CST 2026
+total 2290928
+drwxrwxr-x  2 fasterbybaxter fasterbybaxter       4096 Dec 10 11:57 .
+drwxr-xr-x 57 fasterbybaxter fasterbybaxter       4096 Dec 10 11:53 ..
+-rw-r--r--  1 fasterbybaxter fasterbybaxter 2345897984 Dec 10 11:57 fusioncap_115306_0.db3
+-rw-rw-r--  1 fasterbybaxter fasterbybaxter       1995 Dec 10 11:57 metadata.yaml
+SUCCESS, WITH A WARNING: photos did not arrive steadily (+143 s to +155 s)   (7045 photos, 226.850827984 s, 2.2G)
+/mnt/rigdata/fusioncap_115306
+=== MASTER CLOCK v0.2   fusioncap_115306   read 2026-12-10 12:01:10 ===
+The master clock is the Jetson's clock, as the recorder wrote it beside every message.
+
+/camera/image_raw/compressed       7045 messages
+   rate by the master clock 31.054 a second; by its own stamps 31.055 a second
+   by the master clock its slowest stretch ran at 30.07 a second and its fastest at 31.55
+   its own time against the master clock: -13.901 ms at the start, -13.797 ms at the end
+   BEND: 0.239 ms; allowed 2.0 ms: the pace is steady
+   CHANGE over the recording: +0.104 ms (+0.0005 ms every second); allowed 2.0 ms
+PASS  ON THE CLOCK
+
+/unilidar/cloud                    2718 messages
+   rate by the master clock 11.982 a second; by its own stamps 11.982 a second
+   by the master clock its slowest stretch ran at 11.95 a second and its fastest at 12.01
+   its own time against the master clock: -82.510 ms at the start, -84.111 ms at the end
+   BEND: 5.305 ms; allowed 2.0 ms: THE PACE IS NOT STEADY (between -6.9 and +22.6 ms every second); no single figure per second
+   CHANGE over the recording, END MINUS START: -1.601 ms; allowed 2.0 ms
+FAIL  OFF THE CLOCK
+
+/unilidar/imu                      56948 messages
+   rate by the master clock 251.025 a second; by its own stamps 251.025 a second
+   by the master clock its slowest stretch ran at 250.26 a second and its fastest at 251.44
+   its own time against the master clock: -0.081 ms at the start, -0.085 ms at the end
+   BEND: 0.009 ms; allowed 2.0 ms: the pace is steady
+   CHANGE over the recording: -0.004 ms (-0.0000 ms every second); allowed 2.0 ms
+PASS  ON THE CLOCK
+
+IS EVERYTHING DANCING TO THE SAME TUNE?   NO
+   /unilidar/cloud ends -0.002 s away from where it started against the master clock, and not at a steady pace (bend 0.005 s)
+   Do not time anything in that stream by its own stamps.
+=== END ===
+[WARN] [1796924651.798744830] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 10807; driver's numbers 0 to 10807; lost 1 (and 2 as the camera started)
+[WARN] [1796924657.815078713] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 10992; driver's numbers 0 to 10992; lost 2 (and 2 as the camera started)
+[WARN] [1796924662.331961193] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 11133; driver's numbers 0 to 11133; lost 4 (and 2 as the camera started)
+[WARN] [1796924702.131781254] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 12383; driver's numbers 0 to 12383; lost 5 (and 2 as the camera started)
+[WARN] [1796925244.234605651] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 29433; driver's numbers 0 to 29433; lost 6 (and 2 as the camera started)
+[WARN] [1796925277.866841793] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 30472; driver's numbers 0 to 30472; lost 7 (and 2 as the camera started)
+[WARN] [1796925282.916167296] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 30628; driver's numbers 0 to 30628; lost 8 (and 2 as the camera started)
+[WARN] [1796925355.582420217] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 32878; driver's numbers 0 to 32878; lost 9 (and 2 as the camera started)
+[WARN] [1796925357.799191830] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 32944; driver's numbers 0 to 32944; lost 10 (and 2 as the camera started)
+[WARN] [1796925416.599216569] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 34773; driver's numbers 0 to 34773; lost 11 (and 2 as the camera started)
+[WARN] [1796925421.566714771] [rig_camera_compressed]: the driver let 1 photo(s) go before its number 34929; driver's numbers 0 to 34929; lost 13 (and 2 as the camera started)
+[INFO] [1796925478.934739252] [rig_camera_compressed]: ...36720 frames published; driver's numbers 0 to 36734; lost 13 (and 2 as the camera started)
+[INFO] [1796925480.851130396] [rig_camera_compressed]: ...36780 frames published; driver's numbers 0 to 36794; lost 13 (and 2 as the camera started)
