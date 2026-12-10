@@ -1,0 +1,70 @@
+=== camera v2.0 bench v1: v1.2 (installed, 30 s) against v2.0 (from /tmp, 120 s) ===
+Thu Dec 10 10:37:39 AM CST 2026
+installed camera program: 5c59b5d6d5e54bd5c3b305e209368ccd (v1.2, as expected)
+the bench's own folder: /mnt/rigdata/cambench_5591   free there: 566G
+---DIALS BEFORE
+white_balance_automatic: 1
+white_balance_temperature: 4600
+gain: 0
+auto_exposure: 3 (Aperture Priority Mode)
+exposure_time_absolute: 157
+
+===RUN A_v1_2_installed  program=/home/fasterbybaxter/rig_camera_compressed.py  md5=5c59b5d6d5e54bd5c3b305e209368ccd  recording 30 s
+---THE PROGRAM'S OWN LINES
+[INFO] [1796920663.463998847] [rig_camera_compressed]: applied camera profile /home/fasterbybaxter/arducam_profile.json: 10 ok, 1 failed (owner first; no white balance)
+[INFO] [1796920663.942598851] [rig_camera_compressed]: anchored capture clock (pts0=410426170, ros0=1796920663941478794)
+[INFO] [1796920696.342450653] [rig_camera_compressed]: ...1020 frames published
+RESULT A_v1_2_installed: 905 photos in 28.7 s | by the Jetson's clock at arrival 31.462 a second | by their own stamps 30.000 a second | photo weight 258 kB | data 8.14 MB a second
+   steps between stamps in whole ms (how many of each): 33:872
+   share of steps exactly 33.333 ms (a count): 100 %   | steps over 48 ms (a photo missing between two): 0
+   arrival at the recorder minus the photo's stamp: at the start -249.5 ms, at the end -1600.0 ms | smallest -1600.3, middle -933.7, largest -249.5
+---THE MASTER CLOCK CHECK v0.2 ON THIS RECORDING
+=== MASTER CLOCK v0.2   bag_A_v1_2_installed   read 2026-12-10 10:38:19 ===
+The master clock is the Jetson's clock, as the recorder wrote it beside every message.
+/camera/image_raw/compressed       905 messages
+   rate by the master clock 31.462 a second; by its own stamps 30.000 a second
+   by the master clock its slowest stretch ran at 30.70 a second and its fastest at 32.35
+   ITS STAMPS ARE A COUNT: every step is 33.3333 ms to a microsecond (100.0 % of steps); a count is not a time
+   its own time against the master clock: +266.401 ms at the start, +1600.303 ms at the end
+   BEND: 4.765 ms; allowed 2.0 ms: THE PACE IS NOT STEADY (between +26.7 and +71.0 ms every second); no single figure per second
+   CHANGE over the recording, END MINUS START: +1333.902 ms; allowed 2.0 ms
+FAIL  OFF THE CLOCK
+IS EVERYTHING DANCING TO THE SAME TUNE?   NO
+   /camera/image_raw/compressed ends +1.334 s away from where it started against the master clock, and not at a steady pace (bend 0.005 s)
+   Do not time anything in that stream by its own stamps.
+=== END ===
+
+===RUN B_v2_0_from_tmp  program=/tmp/rig_camera_compressed_v2_0.py  md5=49dac8a12e67a3462751a4855626d37a  recording 120 s
+---THE PROGRAM'S OWN LINES
+[INFO] [1796920700.094799379] [rig_camera_compressed]: applied camera profile /home/fasterbybaxter/arducam_profile.json: 10 ok, 1 failed (owner first; no white balance)
+[INFO] [1796920700.553653322] [rig_camera_compressed]: anchored capture clock (pts0=337238776, ros0=1796920700470908341) v2.0: each photo carries the driver's own time; the first one was 81.7 ms old when pulled
+[INFO] [1796920825.028295224] [rig_camera_compressed]: tally at the end: 3916 photos passed on; driver's numbers 0 to 3917; lost 0 (and 2 as the camera started); stamped with the time now 0; numbering restarts 0; without a number 0
+[INFO] [1796920824.503024605] [rig_camera_compressed]: ...3900 frames published; driver's numbers 0 to 3901; lost 0 (and 2 as the camera started)
+RESULT B_v2_0_from_tmp: 3756 photos in 119.4 s | by the Jetson's clock at arrival 31.458 a second | by their own stamps 31.456 a second | photo weight 262 kB | data 8.23 MB a second
+   steps between stamps in whole ms (how many of each): 28:201 32:3522
+   share of steps exactly 33.333 ms (a count): 0 %   | steps over 48 ms (a photo missing between two): 0
+   arrival at the recorder minus the photo's stamp: at the start 23.4 ms, at the end 16.1 ms | smallest 13.4, middle 22.6, largest 34.4
+---THE MASTER CLOCK CHECK v0.2 ON THIS RECORDING
+=== MASTER CLOCK v0.2   bag_B_v2_0_from_tmp   read 2026-12-10 10:40:27 ===
+The master clock is the Jetson's clock, as the recorder wrote it beside every message.
+/camera/image_raw/compressed       3756 messages
+   rate by the master clock 31.458 a second; by its own stamps 31.456 a second
+   by the master clock its slowest stretch ran at 31.35 a second and its fastest at 31.55
+   its own time against the master clock: -13.781 ms at the start, -13.836 ms at the end
+   BEND: 0.299 ms; allowed 2.0 ms: the pace is steady
+   CHANGE over the recording: -0.055 ms (-0.0005 ms every second); allowed 2.0 ms
+PASS  ON THE CLOCK
+IS EVERYTHING DANCING TO THE SAME TUNE?   YES: 1 streams, each inside 2.0 ms of the master clock from first to last, with no bend over 2.0 ms
+=== END ===
+
+===PUTTING THE EXPOSURE BACK AS FOUND (auto_exposure=3 exposure_time_absolute=157)
+---DIALS AFTER
+white_balance_automatic: 1
+white_balance_temperature: 4600
+gain: 50
+auto_exposure: 3 (Aperture Priority Mode)
+exposure_time_absolute: 157
+---STILL RUNNING (nothing should be)
+the bench's own folder /mnt/rigdata/cambench_5591 is removed
+Thu Dec 10 10:40:27 AM CST 2026
+VERDICT: RAN. Read RESULT A against RESULT B, and the check's answer for each.
