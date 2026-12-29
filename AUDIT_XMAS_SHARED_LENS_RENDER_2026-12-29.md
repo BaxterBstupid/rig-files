@@ -107,6 +107,9 @@ The working chat fills this in and shows you **before every run**. No card, no r
 | Exit code, memory peak | 0, 21.5 GB | 0, 22.6 GB |
 
 ### C. For your eye, in RealityScan's window, beside Model 1
+
+**YOUR VERDICT, 12-29: FAIL (GF-42).** Your words, 5:34 PM: "The last render was a fail. Indistinct shapes, blobs, holes, double images, haloes around objects, warpeed object that should have been straight, blobs that had good photos and lidar information. An overall fail with too few distinct object that resemble the room."
+
 1. The mantel: one line or two?
 2. The south wall and its window: flat, or drawn twice?
 3. The lamp and the mirror's edges: single or doubled?
