@@ -77,7 +77,7 @@ And: no crowd of cameras on one point while the rig was moving. The average erro
 ## 6. CLEAN, THEN PAINT
 **Do:** RealityScan's five tools in one run (loose pieces, filler, holes, smooth, repair). Then unwrap from the settings file, and paint in 8-bit.
 **Mark:** tools MEASURED, 14 minutes on XMAS, **your verdict not given**. Paint settings MEASURED (GP-12).
-**Do not repeat:** a 16-bit paint of 17 sheets (GF-22); colour correction switched on (GF-37).
+**Do not repeat:** the bare unwrap that made Model 1 soft (43 % texture quality); a 16-bit paint of 17 sheets (GF-22); colour correction switched on (GF-37).
 **STOP unless:** the painted area is sensible for the room. XMAS had about 1,000 square metres for a room of about 150.
 
 ## 7. YOUR EYE
@@ -122,6 +122,16 @@ And: no crowd of cameras on one point while the rig was moving. The average erro
 
 ## CROSS-CHECK WITH THE WORKING CHAT
 Read from the ledger on Shadow. Newest first. The tally chat writes here; it runs nothing.
+
+### 2026-12-29, 11:35 AM. Before the whole-room render. Ledger read to line 2,476.
+**Your entry, in the ledger and as GF-40:** "work chat failed to use OUTSIDE lens, failed to use same lens on XMAS and failed to re render entire room with shared-lens."
+
+| What the working chat plans | Step | Against the list |
+|---|---|---|
+| The whole room, not the chair alone, by your word | 5, 6 | Followed |
+| Model 1's recipe of 12-26, with its own unwrap | 6 | **NOT followed.** That unwrap gave 43 % texture quality. Step 6 says unwrap from the settings file, 8-bit paint (GP-12). |
+| Render unless photos and LiDAR come apart | 4b | **Too loose.** This morning's bad placing would have passed it. The pass marks below are the gate. |
+| Cleaning before the paint | 6 | Not planned. Waits for your verdict on the tools. |
 
 ### 2026-12-29, 11:17 AM. XMAS_RSLENS1 running: one lens shared by all photos. Ledger read to line 2,472.
 **Started 11:16 AM by the working chat, on your order.** Step 4. Not in GOLDEN FAIL. One change against this morning's run: the photos share one lens. The 12-24 project is loaded and never saved to.
