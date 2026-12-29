@@ -123,6 +123,27 @@ And: no crowd of cameras on one point while the rig was moving. The average erro
 ## CROSS-CHECK WITH THE WORKING CHAT
 Read from the ledger on Shadow. Newest first. The tally chat writes here; it runs nothing.
 
+### 2026-12-29, 11:17 AM. XMAS_RSLENS1 running: one lens shared by all photos. Ledger read to line 2,472.
+**Started 11:16 AM by the working chat, on your order.** Step 4. Not in GOLDEN FAIL. One change against this morning's run: the photos share one lens. The 12-24 project is loaded and never saved to.
+
+**Pass marks, fixed before the result:**
+
+| Check | 12-24, to beat | SUCCESS needs |
+|---|---|---|
+| Focal length | one, ours | one for every photo, found by RealityScan |
+| Photos in one piece with the scans | 3,484 | 3,480 or more |
+| Photos from the L2 path, median | 10.5 cm | 10.5 cm or less |
+| Photos over 30 cm off the path | none | none |
+| Cameras crowded on one point while moving | none | none |
+| East wall off the LiDAR | 9 cm | 9 cm or less |
+| South wall off the LiDAR | 4 cm | 4 cm or less |
+
+- **FAILURE:** a wall or the path comes out worse than on 12-24.
+- **Average error decides nothing** (GF-04).
+- The working chat's own forecast allows the south wall up to 10 cm. That would be worse than 12-24, so "forecast held" is not success.
+
+**For the record:** OUTSIDE's passed placing with the LiDAR had a lens for each photo, not a shared one. Its 1,163 photo lenses stayed between 863 and 871 px. The ledger's "16.18 to 18.02" counts the LiDAR scans too; the photos alone end at 16.33. One shared lens was used on OUTSIDE's photos-only placing of 12-19.
+
 ### 2026-12-29, 11:02 AM. Ledger read to line 2,467.
 | What the working chat did | Step | Against the list |
 |---|---|---|
