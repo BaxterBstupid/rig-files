@@ -26,6 +26,7 @@ Written by the tally chat from Masters 18 to 121, the ledger and the Golden ledg
 - You judge in RealityScan's window, from where a person stands (GF-06, GF-18).
 - A saved project is never saved over. Every run gets a new name.
 - One chat drives Shadow at a time.
+- **No run without a RUN CARD** (proposed): step number; GOLDEN FAIL looked up; the one change; the recipe written once; steps left out and by whose word; pass marks; time and what is lost if stopped; what happens next either way.
 
 ---
 
@@ -122,6 +123,9 @@ And: no crowd of cameras on one point while the rig was moving. The average erro
 
 ## CROSS-CHECK WITH THE WORKING CHAT
 Read from the ledger on Shadow. Newest first. The tally chat writes here; it runs nothing.
+
+### 2026-12-29, 11:40 AM. Your word: the whole render is made and seen, failed or not.
+The gate at 4b is lifted for this one render. The figures are still taken and written down. The audit is its own file: AUDIT_XMAS_SHARED_LENS_RENDER_2026-12-29.md.
 
 ### 2026-12-29, 11:35 AM. Before the whole-room render. Ledger read to line 2,476.
 **Your entry, in the ledger and as GF-40:** "work chat failed to use OUTSIDE lens, failed to use same lens on XMAS and failed to re render entire room with shared-lens."
