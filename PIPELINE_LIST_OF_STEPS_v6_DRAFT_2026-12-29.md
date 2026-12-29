@@ -26,6 +26,7 @@ Written by the tally chat from Masters 18 to 121, the ledger and the Golden ledg
 - You judge in RealityScan's window, from where a person stands (GF-06, GF-18).
 - A saved project is never saved over. Every run gets a new name.
 - One chat drives Shadow at a time.
+- **Processing first.** Your ruling, 12-29: "its never been the data that has been the problem: it has ALWAYS been the processing of the data." A poor result is first checked for a wrong setting or a step left out. The take is not blamed until every step has been run right once. Measured limits of a take are still written down.
 - **No run without a RUN CARD** (proposed): step number; GOLDEN FAIL looked up; the one change; the recipe written once; steps left out and by whose word; pass marks; time and what is lost if stopped; what happens next either way.
 
 ---

@@ -8,7 +8,11 @@ Kept by the tally chat, which renders nothing. **Your word: the whole render is 
 
 ---
 
-## PART 1. SIGNS OF FAULT IN THE DATA
+## PART 1. WHERE THE PROCESSING HAS TO WORK HARDEST
+
+**Your ruling, 11:44 AM:** "its never been the data that has been the problem: it has ALWAYS been the processing of the data."
+
+**What XMAS itself shows (measured):** on 12-24 these same photos placed 3,484 of 3,489. This morning, with a lens per photo, 3,414 placed. Same data, different processing. So the stretches below are not a fault of the take. They are where a wrong setting shows first.
 
 **The run now:** the Align with one shared lens, started 11:16 AM. At 22 minutes: no error words, memory 16.4 GB, in step with this morning's run. The render comes after it.
 
@@ -23,7 +27,7 @@ This morning 75 photos were in no piece or alone. They fall in three stretches:
 | 141 | **45** | **281** | photos not placed |
 | 24 to 30 | **21** | **435** | the end of the stray block |
 
-**Reading (inference):** these are the take's weak links. The first 20 seconds are dead still; about 284 photos stand on one spot. What ties that block to the rest is the fast, soft stretch at 24 to 30 seconds. That could be why nearly all the 411 stray photos sat in the first 27 seconds.
+**Reading (inference):** these are the stretches that give RealityScan the least to hold on to. The first 20 seconds are dead still; about 284 photos stand on one spot. What ties that block to the rest is the fast, soft stretch at 24 to 30 seconds. That could be why nearly all the 411 stray photos sat in the first 27 seconds.
 
 **What to expect:** a shared lens may steady these stretches. It cannot make a soft photo crisp.
 
@@ -103,6 +107,6 @@ The working chat fills this in and shows you **before every run**. No card, no r
 6. The places the camera saw in the weak stretches of Part 1.
 
 ### D. What it taught
-- What caused each fault: the capture, the placing, the surface or the paint.
+- What caused each fault: the placing, the surface, the paint, or a step left out. Nothing is put down to the take until every processing step has been run right once.
 - The Golden line to enter, GP or GF.
 - The one next step.
