@@ -1,0 +1,35 @@
+ID,Status,Object,What_is_wrong,Why,For_Unreal,X_m,Y_m,Z_m,Marked_by
+U1,FAIL,Ground behind beds and bushes,No picture on it,No photo saw it,Grass or planting,,,,"Claude, not yet passed by operator"
+U2,FAIL,"All roofs, seen close",Shingles drawn by Claude,Camera saw them edge-on,Real shingle material if seen close,-15.8,7.3,2.1,"Claude, not yet passed by operator"
+U3,FAIL,Treetops and back tree crown,Big tree cut above trunk; trees behind shed a flat cut-out,Branches against sky,"Real trees, with shadows",,,,"Claude, not yet passed by operator"
+U4,FAIL,Sky,None in the model,Never part of a scan,Sky for day and night,,,,"Claude, not yet passed by operator"
+U5,FAIL,All window glass,Reflections in the paint,They are in the photos,Real glass and lit rooms,,,,"Claude, not yet passed by operator"
+U6,FAIL,Walls and grass,Daylight and tree shadows in the paint,RealityScan paints what the photos saw,Take the daylight out,,,,"Claude, not yet passed by operator"
+U7,FAIL,Far sides of houses and roofs,Nothing there,Never walked there,Close off or keep out of frame,,,,"Claude, not yet passed by operator"
+U8,FAIL,"Bin: left side and back, and ground behind it",Plain,No photo of the take saw them,"Plain dark plastic, or Unreal's own bin",-16.5,4.1,-0.4,"Claude, not yet passed by operator"
+U9,FAIL,"End of the low roof, from above",Plain,No photo saw it,Same shingles as U2,,,2.1,"Claude, not yet passed by operator"
+U10,FAIL,"Grass, seen close",Fine detail copied from other grass of the yard on about 78 % of the ground,Not seen finely enough,Real grass and leaves if seen close,,,,"Claude, not yet passed by operator"
+U11,FAIL,Truck next door,Ragged from above,"Dark, seen from one side",Take out or use Unreal's own vehicle,-17.2,-12.2,0,"Claude, not yet passed by operator"
+U12,FAIL,Ground between and behind the houses,Plain fill on about four fifths,In no photo,Real driveway and yard if seen,,,,"Claude, not yet passed by operator"
+R1,PASS,New grass,,,,,,,Operator 2026-12-22 (sheet)
+R2,PASS,"Scraps at foot of side wall, cut out",,,,-12.2,7.9,-0.8,Operator 2026-12-22 (Sheet 8)
+R3,PASS,White streaks in the lawn,,,,,,,Operator 2026-12-22 (Sheet 8)
+R4,PASS,Wall colour on grass at side wall,,,,-12.2,7.9,-0.8,Operator 2026-12-22 (Sheet 8)
+R5a,PASS,Door,,,,-14.6,7.0,0.2,Operator 2026-12-22 (sheet)
+R5b,PASS,Three windows beside the door,,,,-15.8,7.3,0.8,Operator 2026-12-22 (sheet)
+R5c,PASS,Barrel,,,,-16.1,5.7,-0.3,Operator 2026-12-22 (sheet)
+R5d,PASS,Bins,,,,-16.5,4.1,-0.1,Operator 2026-12-22 (sheet)
+R5e,PASS,Stump,,,,-11.9,6.2,-0.7,Operator 2026-12-22 (Sheet 8)
+R6,PASS,Sky pieces and jagged roof edges next door,,,,,,,Operator 2026-12-22 (Sheet 8)
+R7,PASS,Two small roof vents next door,,,,,,,Operator 2026-12-22 (Sheet 9)
+P1,PASS,"Roofline, windows, splotch",,,,,,,Operator 2026-12-21
+P2,PASS,Two windows on the side wall,,,,-13.2,8.8,0.7,Operator 2026-12-22
+R8,NOT YET,Bushes and plants,Soft,,,,,,
+R9,PASS,Left end of long wall,,,,,,,Operator 2026-12-22 (Sheet 9)
+R10,NOT YET,In front of the bins,Loose wire,,,,,,
+R14,PASS,Gutter at the addition; backs of thin pieces,,,,-11.9,-1.2,-0.7,Operator 2026-12-22 (in RealityScan)
+P3,PASS,"Whole sample, round 5",,,,,,,Operator 2026-12-22 (Sheet 8 and RealityScan)
+R11,PASS,Garden beds: unseen sides and soil,,,,,,,Operator 2026-12-22 (Sheet 9)
+R12,PASS,Between beds and back fence,,,,,,,Operator 2026-12-22 (Sheet 9)
+R13,PASS,Ground between the houses,,,,,,,Operator 2026-12-22 (Sheet 9)
+P4,PASS,Round 6,,,,,,,Operator 2026-12-22 (Sheet 9)
