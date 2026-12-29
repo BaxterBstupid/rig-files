@@ -78,17 +78,23 @@ The working chat fills this in and shows you **before every run**. No card, no r
 
 ## PART 3. THE FINISHED RENDER (questions fixed before it exists)
 
-### A. Placing, by figures
-| Check | 12-24, to beat | Result |
-|---|---|---|
-| Focal length | one, ours | |
-| Photos in one piece with the scans | 3,484 | |
-| Median from the L2 path | 10.5 cm | |
-| Photos over 30 cm off | none | |
-| Crowded on one point while moving | none | |
-| East wall off the LiDAR | 9 cm | |
-| South wall off the LiDAR | 4 cm | |
-| Photos not placed at 52-61, 84.6-90 and 141 s | (75 this morning) | |
+### A. Placing, by figures (filled in 1:15 PM, from the ledger, line 2,483)
+**Marks as a whole: NOT MET.** PASS or FAIL is yours.
+
+| Check | 12-24, to beat | Shared lens, 12-29 | Mark |
+|---|---|---|---|
+| Focal length | one, ours | 14 different values, though one was asked for | **Not met** |
+| Photos in one piece with the scans | 3,484 | 2,992 | **Not met** |
+| Median from the L2 path | 10.5 cm | 4.8 cm | Met |
+| Photos over 30 cm off | none | none (furthest 17.1 cm) | Met |
+| Crowded on one point while moving | none | none | Met |
+| East wall off the LiDAR | 9 cm | 7 cm | Met |
+| South wall off the LiDAR | 4 cm | 8 cm, on fewer than half the points | **Not met** |
+| Photos outside the main piece | 5 | 497 | Worse |
+
+**Where the 497 went (long gaps):** 33-36, 46-51, 54-61, 83-87, 89-98 and 217-224 seconds.
+**Caution:** the 4.8 cm counts only the photos that stayed. It is not a like-for-like win over 12-24's 3,484.
+**Inside the render:** 162 photos carry an odd lens: 48 at 835 to 839 px and 114 at 1,144 to 1,961 px, against about 867 for the rest. They could paint doubled or misplaced detail (inference).
 
 ### B. Paint and surface, by figures
 | Check | Model 1 | Result |

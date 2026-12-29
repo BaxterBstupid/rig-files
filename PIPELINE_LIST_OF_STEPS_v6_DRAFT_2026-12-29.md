@@ -51,7 +51,7 @@ Written by the tally chat from Masters 18 to 121, the ledger and the Golden ledg
 
 ## 4. PLACE (RealityScan)
 **Do:** photos + L2 path + L2 cloud, all three, every time. **The lens: RealityScan finds it, one camera and one lens for all photos.** Align by a line that saves itself.
-**Mark:** CANON (LiDAR always). RealityScan's own lens: PASSED on OUTSIDE (GP-19), where the photos' lenses stayed close to each other by themselves. One shared lens: used on CHRISTMAS ROOM's photos-only run, 12-16, one steady figure for all 2,349 photos. **With the LiDAR, indoors: NOT YET tried.**
+**Mark:** CANON (LiDAR always). RealityScan's own lens: PASSED on OUTSIDE (GP-19), where the photos' lenses stayed close to each other by themselves. One shared lens: used on CHRISTMAS ROOM's photos-only run, 12-16, one steady figure for all 2,349 photos. **With the LiDAR, indoors: tried on XMAS 12-29, marks NOT MET** (14 lenses, 2,992 photos, 497 left out). **So the lens for indoors is NOT SETTLED; this step's lens line is not ready to pass.**
 **Do not repeat:** a separate lens for each photo indoors (XMAS, 12-29, below); our August lens (GF-34); photos alone (GF-15); the three lever-arm placings (GF-17); LiDAR with "Generate aerial poses" (it did not join, 12-18).
 
 ## 4b. THE PLACING CHECK (new)
@@ -115,7 +115,7 @@ And: no crowd of cameras on one point while the rig was moving. The average erro
 4. **The blur verdict.** v5 had it as a step. You put the blur test "on the back burner" (12-15), and on XMAS you overrode it. v6 leaves it out as a gate. Right?
 
 ## NOT SETTLED, SO NOT WRITTEN AS FACT
-- Whether one shared lens, found by RealityScan, helps indoors with the LiDAR. Not tried. The lens per photo did not.
+- Which lens setting is right indoors with the LiDAR. Three tried on XMAS: ours fixed (12-24, most photos), one per photo (12-29), one shared but left Unknown (12-29). None met every mark.
 - Whether cutting XMAS's first 27 seconds helps. Nearly all the stray cameras are there.
 - The camera's true place against the L2. August's figure passed by eye only.
 - Whether a cleaned LiDAR cloud (it helped 130955) would help XMAS.
@@ -124,6 +124,14 @@ And: no crowd of cameras on one point while the rig was moving. The average erro
 
 ## CROSS-CHECK WITH THE WORKING CHAT
 Read from the ledger on Shadow. Newest first. The tally chat writes here; it runs nothing.
+
+### 2026-12-29, 1:15 PM. The shared-lens placing: marks NOT MET. Ledger read to line 2,487.
+- **Not met:** one lens (14 values), 3,480 photos (2,992), south wall 4 cm (8 cm).
+- **Met:** path 4.8 cm, none over 30 cm, none crowded, east wall 7 cm. These count only the photos that stayed.
+- **The tally chat's own advice was behind this trial** (one shared lens, step 4). It did not hold up as set.
+- **A lead (measured):** most photos settled at 866.6 to 869.2 px. OUTSIDE's settled at 863 to 871. Our August lens is 848.8. Two takes agree with each other and not with August.
+- **Candidate for the next single trial, waiting for your word:** the same placing with one shared lens GIVEN at about 867 px with this run's own distortion, not left Unknown. It is close to GF-34 (August lens fixed); what differs is the number, and where it comes from.
+- **The render started 12:58 PM** from Component 0, by your word, failed or not. Pieces were listed and the check was shown first, as asked.
 
 ### 2026-12-29, 11:48 AM. The first RUN CARD. Ledger read to line 2,477.
 The working chat filled in all eight lines. It uses Model 1's recipe on purpose, so the placing is the only change. **The tally chat accepts that:** the STOP on the paint is withdrawn for this render.
