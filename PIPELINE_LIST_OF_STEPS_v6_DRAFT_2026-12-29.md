@@ -125,6 +125,11 @@ And: no crowd of cameras on one point while the rig was moving. The average erro
 ## CROSS-CHECK WITH THE WORKING CHAT
 Read from the ledger on Shadow. Newest first. The tally chat writes here; it runs nothing.
 
+### 2026-12-29, 11:48 AM. The first RUN CARD. Ledger read to line 2,477.
+The working chat filled in all eight lines. It uses Model 1's recipe on purpose, so the placing is the only change. **The tally chat accepts that:** the STOP on the paint is withdrawn for this render.
+- **This render judges the shape:** walls, doubles, the mantel, the lamp. Its paint will be as soft as Model 1's.
+- **Recommended next, waiting for your word:** the GP-12 paint on the same saved surface, as a run of its own. The surface is not built again.
+
 ### 2026-12-29, 11:40 AM. Your word: the whole render is made and seen, failed or not.
 The gate at 4b is lifted for this one render. The figures are still taken and written down. The audit is its own file: AUDIT_XMAS_SHARED_LENS_RENDER_2026-12-29.md.
 
