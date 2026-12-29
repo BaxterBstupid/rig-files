@@ -96,13 +96,15 @@ The working chat fills this in and shows you **before every run**. No card, no r
 **Caution:** the 4.8 cm counts only the photos that stayed. It is not a like-for-like win over 12-24's 3,484.
 **Inside the render:** 162 photos carry an odd lens: 48 at 835 to 839 px and 114 at 1,144 to 1,961 px, against about 867 for the rest. They could paint doubled or misplaced detail (inference).
 
-### B. Paint and surface, by figures
+### B. Paint and surface, by figures (2:50 PM; ledger line 2,488)
 | Check | Model 1 | Result |
 |---|---|---|
-| Texture quality | 43 % | |
-| Painted area, for a room of about 150 square metres | about 1,000 | |
-| Triangles | about 9 million | |
-| Exit code, memory peak | 0, 21.5 GB | |
+| Texture quality | 43 % | To be read in RealityScan's window |
+| Painted area, for a room of about 150 square metres | about 1,000 | To be read in RealityScan's window |
+| Triangles | about 9 million | To be read; the model file is 263 MB against 296 MB |
+| Paint pictures | 3 | **6** |
+| Time | 83.9 min | 102.6 min (forecast 84: missed by 18.6) |
+| Exit code, memory peak | 0, 21.5 GB | 0, 22.6 GB |
 
 ### C. For your eye, in RealityScan's window, beside Model 1
 1. The mantel: one line or two?

@@ -125,6 +125,14 @@ And: no crowd of cameras on one point while the rig was moving. The average erro
 ## CROSS-CHECK WITH THE WORKING CHAT
 Read from the ledger on Shadow. Newest first. The tally chat writes here; it runs nothing.
 
+### 2026-12-29, 2:50 PM. The shared-lens render is done. Ledger read to line 2,490.
+- **Ended 2:40 PM, exit 0, 102.6 minutes, saved.** Six paint pictures against Model 1's three; surface file smaller (263 MB against 296 MB). Its verdict waits for your eye.
+- **Not rendered yet:** this morning's placing with a lens per photo, as on OUTSIDE. It was stopped on figures, never seen. Its render waits for your word.
+- **THE LITMUS (your idea, on trial, NOT a step yet).** Map 1 graded the 12-24 placing against the LiDAR. It only reads; it never picks, moves or removes a photo (GF-11).
+  - Bare mantel wall: 74 % of the areas over 10 cm off, 2 % within 5 cm. South wall: 2 to 3 cm off. Most of the living room has enough views.
+  - Known fault, found by your eye: objects look like patchwork because the LiDAR holds them as blobs. Map 2 should judge bare walls as whole walls and leave objects out.
+  - It earns a place only if it shows the faults you see in the renders.
+
 ### 2026-12-29, 1:15 PM. The shared-lens placing: marks NOT MET. Ledger read to line 2,487.
 - **Not met:** one lens (14 values), 3,480 photos (2,992), south wall 4 cm (8 cm).
 - **Met:** path 4.8 cm, none over 30 cm, none crowded, east wall 7 cm. These count only the photos that stayed.
