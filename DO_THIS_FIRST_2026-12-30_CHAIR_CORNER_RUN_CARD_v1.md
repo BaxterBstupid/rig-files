@@ -1,3 +1,5 @@
+> **Replaced by v2:** `DO_THIS_FIRST_2026-12-30_CHAIR_CORNER_RUN_CARD_v2.md`. Read that one.
+
 # DO THIS FIRST
 
 **Wednesday, December 30, 8:00 AM. Render a small part of the XMAS room: the chair and its corner.**
