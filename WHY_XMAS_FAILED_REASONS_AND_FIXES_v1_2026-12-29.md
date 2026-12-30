@@ -1,3 +1,5 @@
+> **Replaced by v2, which corrects a mistake:** `WHY_XMAS_FAILED_REASONS_AND_FIXES_v2_2026-12-30.md`.
+
 # Why XMAS failed: reasons and fixes
 
 **The render:** XMAS 114923, the whole room, lens per photo, December 29, 5:23 to 7:14 PM. **Your word: "This is a FAIL."** (7:46 PM)

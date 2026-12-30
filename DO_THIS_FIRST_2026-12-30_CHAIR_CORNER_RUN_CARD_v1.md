@@ -1,4 +1,4 @@
-> **Replaced by v2:** `DO_THIS_FIRST_2026-12-30_CHAIR_CORNER_RUN_CARD_v2.md`. Read that one.
+> **Replaced by v3:** `DO_THIS_FIRST_2026-12-30_CHAIR_CORNER_RUN_CARD_v3.md`. Read that one.
 
 # DO THIS FIRST
 

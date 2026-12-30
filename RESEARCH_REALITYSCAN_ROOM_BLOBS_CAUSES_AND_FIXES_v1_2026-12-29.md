@@ -1,6 +1,8 @@
 # Why the RealityScan 2.1.1 room mesh blobs, haloes and melts, and what to try, in order
 
-> Outside research report, delivered 2026-12-29, 8:13 PM Central, written from public sources with no access to this repo. Copied here at the operator's word. Our own findings, and where this report conflicts with his rulings, are in `WHY_XMAS_FAILED_REASONS_AND_FIXES_v1_2026-12-29.md`.
+> Outside research report, delivered 2026-12-29, 8:13 PM Central, written from public sources with no access to this repo. Copied here at the operator's word. Our own findings, and where this report conflicts with his rulings, are in `WHY_XMAS_FAILED_REASONS_AND_FIXES_v2_2026-12-30.md`.
+>
+> **Caution, December 30:** this report was told that switching the LiDAR off removed the chair's blob. That was the tally chat's mistake; the near photos did it. Where the report cites "your chair test" as support for cause 1, that support falls away.
 
 The most likely main cause is that the hand-held LiDAR cloud is being used to build the surface. RealityScan has been told the cloud is "Noise free", yet its walls are about 8 cm thick, and it sits up to 12 cm away from where the photos put the same walls. The mesher treats the cloud as exact and merges it with the photo depth maps, which gives blobs, haloes, dents and doubled edges. The first fix is to keep the LiDAR for alignment and scale only, switch it off for meshing, and repair the photo-to-LiDAR registration. The thin dark chair legs, the mirror, the lit tree and the dark leather are a separate problem. No setting will fix them, because the photos themselves don't carry enough reliable geometry for those objects.
 
