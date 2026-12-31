@@ -1,3 +1,5 @@
+**Replaced by v7 DRAFT (December 31, 2026). Kept for its cross-check log.**
+
 # THE PIPELINE: LIST OF STEPS (v6 DRAFT, 2026-12-29)
 
 **DRAFT. Not in force until you pass it.** v5 stands until then, except its lens step, which your 12-21 ruling had already set aside.
