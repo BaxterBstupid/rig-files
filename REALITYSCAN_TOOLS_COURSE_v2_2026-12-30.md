@@ -16,7 +16,7 @@
 - **Run turn_check_v1.py on B's placing first** (the whole-walk placing of December 29). It has not been tested for where its cameras point. It compares every photo with the LiDAR's own path, not with another placing. Reads only.
 - Then run it on the corner's own placing, to see which group is the wrong one.
 - What to compare with: the 12-24 whole-walk placing holds a median of 1.5 degrees, 90 % under 3.5, largest 9.1.
-- Free extra: Quality Analysis on the base. It has never been run here. Save nothing.
+- Quality Analysis on the base, with its Advanced part: **misalignment detection** marks cameras RealityScan itself judges misplaced. Never run here. Window only: the operator's hand. Save nothing.
 
 **The lesson for the FAIL list, if the operator rules it:** placing only separate stretches of a walk. "One piece" did not mean the photos agreed. Likely reason (inference): with the walk between them left out, the groups shared too little picture detail and were held together by position alone, and position does not say which way a photo points. **Place the whole walk; choose near photos only for the surface and paint.**
 
@@ -51,7 +51,7 @@
 | Red stocking | 3.1 | 3.2 | 2.9 |
 
 - **Expect:** better grey stockings and garland. Little for the bag: it goes from nothing to almost nothing.
-- **Keep the placing fixed** so only the surface changes. Epic's page does not say whether layers can be added to a project already placed. **Prove that on a copy first.**
+- **Keep the placing fixed** so only the surface changes. Our record lists `-setImagesLayer <file> <type>` for this; Epic's layer page does not say it works on a project already placed. **Prove it on a copy first.**
 - Layer names (Documented): photo.jpg is the geometry layer, photo.jpg.texture.jpg is the paint. Lifted copies go in a NEW folder on D:. The originals are never touched. Set the paint to use the texture layer.
 
 ## Step 4. Only if they still spoil the picture: masks on glass
