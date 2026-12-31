@@ -1,3 +1,5 @@
+**Replaced by v2 (December 30, 8:35 PM): build C's placing is split. Use v2.**
+
 # The course after build C: RealityScan's tools, in order (v1, December 30, 2026)
 
 **For the working chat, from the tally chat. This is a plan, not a GO. Build C runs exactly as it is: change nothing in it. Each step below waits for the operator's word.**
