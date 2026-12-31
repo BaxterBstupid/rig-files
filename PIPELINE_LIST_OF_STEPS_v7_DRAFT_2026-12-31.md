@@ -128,5 +128,5 @@ One piece and a small average error prove nothing (GF-04, and build C).
 - The camera's true place against the L2. August's figure passed by eye only.
 - Whether fixing object by object in Blender can work for a whole room.
 
-## WHERE THE WORK STANDS, December 31, 11:30 AM
+## WHERE THE WORK STANDS, December 31, 11:24 AM
 Steps 4 to 7, on one corner of XMAS (chair, dark bag, hearth). Base: build B. Next: the turn check on B. The day's order is in SCHEDULE_FOR_THE_WORK_CHAT_2026-12-31.md.

@@ -1,4 +1,4 @@
-**Numbered copy v7 of the living page, taken December 31, 2026, 11:35 AM (page revision 144, ledger 2,600 lines). The living page wins: https://claude.ai/artifact/2GWHpXgqfQpewNkcjg4jyz**
+**Numbered copy v7 of the living page, taken December 31, 2026, 11:23 AM (page revision 144, ledger 2,600 lines). The living page wins: https://claude.ai/artifact/2GWHpXgqfQpewNkcjg4jyz**
 
 # Pipeline tally
 

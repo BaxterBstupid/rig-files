@@ -1,6 +1,6 @@
 # Schedule for the working chat, Thursday, December 31, 2026
 
-**From the tally chat, 11:30 AM. It follows the operator's own list of last night (tally row 37): B is the base; turn check; misalignment detection; new paint; Blender; RealityScan paints again; his eye. The times are the tally chat's. Shadow is OFF now: if it comes on later than 12:30 PM, slide everything after it by the same amount.**
+**From the tally chat, written 11:24 AM. It follows the operator's own list of last night (tally row 37): B is the base; turn check; misalignment detection; new paint; Blender; RealityScan paints again; his eye. The times are the tally chat's. Shadow is OFF now: if it comes on later than 12:30 PM, slide everything after it by the same amount.**
 
 **Rules for the day:** one change per run. No card, no run. Each run waits for his word. Save under a new name. Log it in the ledger. Never save in RealityScan's window. PASS only on photo real.
 
