@@ -1,3 +1,5 @@
+**Replaced by v8 DRAFT (December 31, 2026, 5:25 PM).**
+
 # THE PIPELINE: LIST OF STEPS (v7 DRAFT, 2026-12-31)
 
 **DRAFT. Not in force until the operator passes it.** Written by the tally chat from v6, Master 124, the tally to row 37 and his rulings to the night of December 30. The day-by-day cross-check stays in v6.
