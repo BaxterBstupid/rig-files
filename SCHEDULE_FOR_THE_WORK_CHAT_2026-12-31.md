@@ -1,3 +1,5 @@
+**Replaced by CORNER_ONE_GOAL_REALITYSCAN_TOOLS_v1_2026-12-31.md, by the operator's plan of December 31, 5:32 PM.**
+
 # Schedule for the working chat, Thursday, December 31, 2026
 
 **From the tally chat, written 11:24 AM. It follows the operator's own list of last night (tally row 37): B is the base; turn check; misalignment detection; new paint; Blender; RealityScan paints again; his eye. The times are the tally chat's. Shadow is OFF now: if it comes on later than 12:30 PM, slide everything after it by the same amount.**

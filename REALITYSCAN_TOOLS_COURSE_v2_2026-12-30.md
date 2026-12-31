@@ -1,3 +1,5 @@
+**Replaced by CORNER_ONE_GOAL_REALITYSCAN_TOOLS_v1_2026-12-31.md, by the operator's plan of December 31, 5:32 PM.**
+
 # The course after build C: RealityScan's tools, in order (v2, December 30, 2026, 8:35 PM)
 
 **For the working chat, from the tally chat. This is a plan, not a GO. It replaces v1: build C has ended and its placing is split. Each step below waits for the operator's word.**
