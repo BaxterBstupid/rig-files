@@ -1,3 +1,5 @@
+**Replaced by v9 DRAFT (December 31, 2026, 5:26 PM).**
+
 # THE PIPELINE: LIST OF STEPS (v8 DRAFT, 2026-12-31)
 
 **DRAFT. Not in force until the operator passes it.** v8 is v7 with one addition: every new tool now has a step, a trigger and a way in or out. Written by the tally chat from v6, Master 124, the tally to row 37 and his rulings to the night of December 30. The day-by-day cross-check stays in v6.
