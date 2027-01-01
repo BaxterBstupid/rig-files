@@ -25,7 +25,7 @@
 | 2 | Photo-consistency paint | Paint | **Done, 6.0 min.** Same marks. The stocking's name not readable, red smear down the post, white patches on the rug | Not picked: **DROPPED** |
 | 3 | Brightened copies | Surface | **OPEN, half done (night of December 31). Waits behind 10a and 10b by his word of January 1.** First try was not a test (old depth maps reused, painted from the copies). Second try: **the surface is built and is new** (588,218 triangles, 29.4 m2; B 572,568, 36.2 m2; median 3.8 mm from B) and saved as `corner_bright2_surface.rsproj`; the paint failed at once ("Invalid or corrupted input data", cause not known), so he has not seen it. **Tally chat's proposal:** on a copy, set the shape layer of the 736 photos back to the originals, then paint with the Mosaicing file that worked on B. Plan as set: surface built from brightened copies, painted from the original photos with Mosaicing; same placing, box and 736 photos. Look first at the chair's dark frame | |
 | 3b | Quality map (`-calculateQualityTexture`) | Nothing; on a copy | Runs at the end of row 3's build, same four cameras | |
-| 4 | Masks on mirror and window glass | Surface and paint | | |
+| 4 | Our own masks on the window glass (no mirror, by his word) | Surface and paint | | |
 | 5 | Rematch | Placing, then surface and paint | | |
 | 6 | Hand-placed points | Placing, then surface and paint | | |
 | 7 | A direction for each photo | Placing, then surface and paint | | |
@@ -65,7 +65,7 @@ They helped shape and paint B. They are placed wrong, not blurred, and no photo 
 |---|---|---|---|
 | P1 | Mantel, post, wall | Straight pieces; holes closed; the red mark on the post gone | |
 | P2 | Window | Flat pane, straight frame, glass set back | |
-| P3 | Mirror | Flat glass in a straight gold frame; Unreal makes the reflection | |
+| P3 | Mirror | **Blank.** A flat, empty pane in its frame; no reflection is made | "Ignore the mirror, we will have to let mirrors be blank space. It's not practical to think that we can create a photo real reflection." (2:20 PM, January 1) |
 | P4 | Chair | Frame and legs rebuilt | |
 | P5 | Red stocking, grey stockings | Cleaned shape, painted from a sharp photo of each | |
 | P6 | Rug and floor | Flat, painted from the best photos | |
@@ -81,7 +81,7 @@ The order is the tally chat's proposal; he may change it.
 | Measure from the photos and the LiDAR | Our own tools, in the work chat's session |
 | Build, straighten, cut, look through a photo's own camera | **Blender** on Shadow, driven by the work chat (5.3.1 on December 28) |
 | Paint | RealityScan from the near photos with the best paint. Where one sharp photo is laid in by hand, that piece comes in already painted and is not painted over |
-| Mirror reflection, window glass, film lights | Unreal |
+| Window glass, film lights | Unreal |
 
 OUTSIDE's fixes were built by our own tools in the session, with no Blender. The chair (December 28 and 29) was built in Blender.
 
