@@ -60,7 +60,7 @@ They helped shape and paint B. They are placed wrong, not blurred, and no photo 
 
 The order is the tally chat's proposal; he may change it.
 
-**The platform (the tally chat's proposal; he has not ruled):**
+**The platform: BLENDER.** His words, 6:35 PM, December 31: "Blender sounds like the next step after we exhaust all of Realitys options." The split of the jobs below is the tally chat's proposal:
 | Job | Where |
 |---|---|
 | Measure from the photos and the LiDAR | Our own tools, in the work chat's session |
