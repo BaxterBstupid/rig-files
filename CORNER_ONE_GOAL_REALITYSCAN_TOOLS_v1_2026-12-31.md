@@ -23,7 +23,7 @@
 | 0b | Misalignment detection on B | Nothing; reads only | **Not read.** Whether it marks the seven photos is not known. Goes with row 5's card | |
 | 1 | Mosaicing paint | Paint | **Done, 10.3 min.** Same surface, same unwrap, one 8192 picture. Finer strokes on the red stocking, rug pattern comes through, speckled patch on the bag gone. Adds grain; the red on the post is smaller but sharper. Chair's shape unchanged | "The mosaicing looks best." **NEW BEST** |
 | 2 | Photo-consistency paint | Paint | **Done, 6.0 min.** Same marks. The stocking's name not readable, red smear down the post, white patches on the rug | Not picked: **DROPPED** |
-| 3 | Brightened copies | Surface | **OPEN, half done (night of December 31). START HERE on January 1.** First try was not a test (old depth maps reused, painted from the copies). Second try: **the surface is built and is new** (588,218 triangles, 29.4 m2; B 572,568, 36.2 m2; median 3.8 mm from B) and saved as `corner_bright2_surface.rsproj`; the paint failed at once ("Invalid or corrupted input data", cause not known), so he has not seen it. **Tally chat's proposal:** on a copy, set the shape layer of the 736 photos back to the originals, then paint with the Mosaicing file that worked on B. Plan as set: surface built from brightened copies, painted from the original photos with Mosaicing; same placing, box and 736 photos. Look first at the chair's dark frame | |
+| 3 | Brightened copies | Surface | **OPEN, half done (night of December 31). Waits behind 10a and 10b by his word of January 1.** First try was not a test (old depth maps reused, painted from the copies). Second try: **the surface is built and is new** (588,218 triangles, 29.4 m2; B 572,568, 36.2 m2; median 3.8 mm from B) and saved as `corner_bright2_surface.rsproj`; the paint failed at once ("Invalid or corrupted input data", cause not known), so he has not seen it. **Tally chat's proposal:** on a copy, set the shape layer of the 736 photos back to the originals, then paint with the Mosaicing file that worked on B. Plan as set: surface built from brightened copies, painted from the original photos with Mosaicing; same placing, box and 736 photos. Look first at the chair's dark frame | |
 | 3b | Quality map (`-calculateQualityTexture`) | Nothing; on a copy | Runs at the end of row 3's build, same four cameras | |
 | 4 | Masks on mirror and window glass | Surface and paint | | |
 | 5 | Rematch | Placing, then surface and paint | | |
@@ -31,8 +31,11 @@
 | 7 | A direction for each photo | Placing, then surface and paint | | |
 | 8 | More sensitive detection | Placing, then surface and paint | | |
 | 9 | Another lens model | Placing, then surface and paint | | |
+| 10a | AI masking, used for the PAINT only | Paint | **NEXT.** From the placed Sample with no mesh. One surface, painted twice: masks off, masks on | "Put AI masking 16 bit photos on the list." (January 1) |
+| 10b | AI masking, used for the PLACING only | Placing, then surface and paint | After 10a. From the unplaced Sample. Placing check before any build | as above |
+| 11 | 16-bit photos | Surface and paint | Our camera's photos are 8-bit, so what a 16-bit copy can add is not known. Not the 16-bit paint that crashed (GF-22) | as above |
 
-**The order from here:** 3, 3b, 0b, 5, 6, 4, 7, 8, 9. Shape first, then placing, then the glass, then the rest.
+**The order from here, January 1:** 10a, 10b (his words: "We should step back and run the other two meshes from a clean non meshed Sample. Do that next." The two mask uses never run), then 3, 3b, 0b, 5, 6, 4, 7, 8, 9, 11. The masks are made first and he sees them over their photos before anything is placed or built (GF-24). Shape first, then placing, then the glass, then the rest.
 
 **A row is closed only by** a result he has seen (or, for a check, a result reported to him), with a ledger line. If a tool will not run, the reason goes in the row and he decides.
 
