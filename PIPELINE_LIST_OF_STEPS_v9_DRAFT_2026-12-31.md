@@ -121,7 +121,7 @@ One piece and a small average error prove nothing (GF-04, and build C).
 ## 8. FIX
 **In this order:**
 1. RealityScan's own tools (your canon of 12-28).
-2. **Blender:** true edges, flat walls, thin parts, the halo cut away. CANON, GP-16. Write down the minutes each object takes.
+2. **THE OUTSIDE PROTOCOL** (his word, December 31, 6:32 PM: "Once Reality has done its job, then we begin the OUTSIDE protocol: improvising from other photos (not ignoring our existing data), straightening things that are not straight..."), **built in Blender:** true edges, flat walls, thin parts, the halo cut away. CANON, GP-16. Write down the minutes each object takes.
 3. What cannot be fixed goes on the Unreal List.
 
 **Mark:** the fix loop PASSED on OUTSIDE over seven rounds (GP-10).
@@ -163,5 +163,5 @@ One piece and a small average error prove nothing (GF-04, and build C).
 
 ## WHERE THE WORK STANDS, December 31, 5:26 PM
 - B is the base and is in motion, by the operator's word at 5:23 PM.
-- Next, in order: turn check on B (4b); misalignment detection on B (4b); Mosaicing, then photo-consistency (6); his eye on the three paints. Then Blender (8).
-- 4c runs only if a check at 4b fails near the corner.
+- **Updated 6:35 PM.** The day-to-day list is CORNER_ONE_GOAL_REALITYSCAN_TOOLS_v1_2026-12-31.md. In order: every RealityScan tool on its board (Mosaicing is the best so far; brightened copies running); then the OUTSIDE protocol (8); then RealityScan paints again (8b); then Unreal.
+- The rematch (4c) runs whatever 4b says, by his rule: "We have to stay committed to using all of RS tools. No excuses."

@@ -60,6 +60,16 @@ They helped shape and paint B. They are placed wrong, not blurred, and no photo 
 
 The order is the tally chat's proposal; he may change it.
 
+**The platform (the tally chat's proposal; he has not ruled):**
+| Job | Where |
+|---|---|
+| Measure from the photos and the LiDAR | Our own tools, in the work chat's session |
+| Build, straighten, cut, look through a photo's own camera | **Blender** on Shadow, driven by the work chat (5.3.1 on December 28) |
+| Paint | RealityScan from the near photos with the best paint. Where one sharp photo is laid in by hand, that piece comes in already painted and is not painted over |
+| Mirror reflection, window glass, film lights | Unreal |
+
+OUTSIDE's fixes were built by our own tools in the session, with no Blender. The chair (December 28 and 29) was built in Blender.
+
 **The rules**
 1. **Our own data first:** the photos, the LiDAR and the best surface say where a thing is and how big. Improvise only what they do not show, and say which part was improvised.
 2. **Measure from several photos; never guess a place** (GF-33). A photo used for paint is matched to the model first.
