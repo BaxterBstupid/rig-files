@@ -2,6 +2,8 @@
 
 **His plan, 5:32 PM, in his words:** "our goals here until we go to Blender are to use the RS tools to get a better image. Corner is a good example of a complex Sample that we can experiment on. The plan forward: let B finish, then begin to utilize all the tools that RS has."
 
+**BEST SO FAR: B with the MOSAICING paint** (`corner_pair_Bm.rsproj`, his word 6:10 PM, December 31: "The mosaicing looks best." A pick, not a PASS.) **NEXT: row 3, brightened copies; run card first, nothing starts without his GO.**
+
 **This is the only list to work from until Blender.** It replaces the schedule of December 31, the tools course v2, and "only if" for the tools in step list v9: every tool below gets its trial. Blender waits until this page is done.
 
 ## How each trial goes
@@ -16,10 +18,10 @@
 | # | Tool | What changes | Result | His word |
 |---|---|---|---|---|
 | 0a | Turn check on B | Nothing; reads only | **Done.** Half within 1.2 degrees; no stretch over 6. 7 of the 736 near photos are 18 to 20 degrees off, one burst at 60.3 to 60.6 s | |
-| 0b | Misalignment detection on B | Nothing; reads only | In progress | |
-| 1 | Mosaicing paint | Paint | | |
-| 2 | Photo-consistency paint | Paint | | |
-| 3 | Brightened copies | Surface | | |
+| 0b | Misalignment detection on B | Nothing; reads only | **Not read.** Whether it marks the seven photos is not known. Goes with row 5's card | |
+| 1 | Mosaicing paint | Paint | **Done, 10.3 min.** Same surface, same unwrap, one 8192 picture. Finer strokes on the red stocking, rug pattern comes through, speckled patch on the bag gone. Adds grain; the red on the post is smaller but sharper. Chair's shape unchanged | "The mosaicing looks best." **NEW BEST** |
+| 2 | Photo-consistency paint | Paint | **Done, 6.0 min.** Same marks. The stocking's name not readable, red smear down the post, white patches on the rug | Not picked: **DROPPED** |
+| 3 | Brightened copies | Surface | **NEXT.** Surface built from brightened copies, painted from the original photos with Mosaicing; same placing, box and 736 photos. Look first at the chair's dark frame | |
 | 4 | Masks on mirror and window glass | Surface and paint | | |
 | 5 | Rematch | Placing, then surface and paint | | |
 | 6 | Hand-placed points | Placing, then surface and paint | | |
