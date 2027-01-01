@@ -42,6 +42,17 @@
 ## The seven turned photos
 They helped shape and paint B. They are placed wrong, not blurred, and no photo is dropped for its look (GF-11). RealityScan's rematch (5) is the tool that can put them right. Whether they cause the ghost is not known.
 
+## Between the tools and Blender: BY HAND IN REALITYSCAN
+**His words, 10:11 AM, January 1, 2027:** "The next step after the overall clean from the tools is me manually selecting areas and using the tools."
+
+**When:** after the rows above are closed, before the OUTSIDE protocol. He selects; the work chat prepares and records.
+
+1. The work chat makes a COPY of the best project under a new name for him to work in. The best itself is never saved over.
+2. He selects an area (lasso, rectangle or box) and uses one tool on it: cut out, close holes, smooth or simplify.
+3. RealityScan makes a new model for each smoothing or simplifying and keeps the old one (Documented). One area, one tool, one look.
+4. Simplify loses the paint (Documented); any change of shape is painted again with the best paint before he judges it.
+5. Each area gets a ledger line: what, which tool, his word. What the tools cannot fix goes on the OUTSIDE protocol's list.
+
 ## After RealityScan: THE OUTSIDE PROTOCOL
 **His words, 6:32 PM, December 31:** "Once Reality has done its job, then we begin the OUTSIDE protocol: improvising from other photos (not ignoring our existing data), straightening things that are not straight (the mantle) if we have to use other photos."
 
