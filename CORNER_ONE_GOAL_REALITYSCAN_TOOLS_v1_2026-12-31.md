@@ -51,7 +51,8 @@ They helped shape and paint B. They are placed wrong, not blurred, and no photo 
 2. He selects an area (lasso, rectangle or box) and uses one tool on it: cut out, close holes, smooth or simplify.
 3. RealityScan makes a new model for each smoothing or simplifying and keeps the old one (Documented). One area, one tool, one look.
 4. Simplify loses the paint (Documented); any change of shape is painted again with the best paint before he judges it.
-5. Each area gets a ledger line: what, which tool, his word. What the tools cannot fix goes on the OUTSIDE protocol's list.
+5. **One object by itself** (his words, 10:23 AM, January 1: "Thats a good plan."): he selects the object; on a copy everything else is removed, so it is its own model; it is cleaned and painted alone, from photos that see it well; Blender sets it back in its place and closes the cut edge. **First object: the red stocking.** Not tried yet on a cut from B; the chair (December 28) was built and painted alone in its own box.
+6. Each area or object gets a ledger line: what, which tool, his word. What the tools cannot fix goes on the OUTSIDE protocol's list.
 
 ## After RealityScan: THE OUTSIDE PROTOCOL
 **His words, 6:32 PM, December 31:** "Once Reality has done its job, then we begin the OUTSIDE protocol: improvising from other photos (not ignoring our existing data), straightening things that are not straight (the mantle) if we have to use other photos."
