@@ -6,7 +6,7 @@
 
 **HIS RULE, 6:15 PM, December 31:** "We have to stay committed to using all of RS tools. No excuses." Every row below gets its trial. None is held in reserve, and none is skipped because an earlier one worked.
 
-**This is the only list to work from until Blender.** It replaces the schedule of December 31, the tools course v2, and "only if" for the tools in step list v9: every tool below gets its trial. Blender waits until this page is done.
+**This is the only list to work from.** It replaces the schedule of December 31, the tools course v2, and "only if" for the tools in step list v9: every tool below gets its trial. The OUTSIDE protocol (below) waits until the board is done.
 
 ## How each trial goes
 1. One tool, one change, one run card, his GO.
@@ -39,5 +39,30 @@
 ## The seven turned photos
 They helped shape and paint B. They are placed wrong, not blurred, and no photo is dropped for its look (GF-11). RealityScan's rematch (5) is the tool that can put them right. Whether they cause the ghost is not known.
 
-## When we go to Blender
-When every row is closed, or when he says so. The best image on the board goes, not the last one.
+## After RealityScan: THE OUTSIDE PROTOCOL
+**His words, 6:32 PM, December 31:** "Once Reality has done its job, then we begin the OUTSIDE protocol: improvising from other photos (not ignoring our existing data), straightening things that are not straight (the mantle) if we have to use other photos."
+
+**When:** every row on the board is closed, or he says so. **From what:** the best image on the board, not the last one.
+
+**What it is:** the fix loop that passed his eye on OUTSIDE (December 21 and 22: flat walls, windows with the glass set back, a straight roofline, window detail laid in from one good photo, missing roof filled in). Here it is done object by object. Blender or the fix loop's own tools may build the pieces.
+
+| # | Object | Fix | His word |
+|---|---|---|---|
+| P1 | Mantel, post, wall | Straight pieces; holes closed; the red mark on the post gone | |
+| P2 | Window | Flat pane, straight frame, glass set back | |
+| P3 | Mirror | Flat glass in a straight gold frame; Unreal makes the reflection | |
+| P4 | Chair | Frame and legs rebuilt | |
+| P5 | Red stocking, grey stockings | Cleaned shape, painted from a sharp photo of each | |
+| P6 | Rug and floor | Flat, painted from the best photos | |
+| P7 | Wreath | Its own piece, from a good photo | |
+| P8 | Dark bag | Simple shape, painted from the close photo | |
+| P9 | Curtains, garland | Hardest, last | |
+
+The order is the tally chat's proposal; he may change it.
+
+**The rules**
+1. **Our own data first:** the photos, the LiDAR and the best surface say where a thing is and how big. Improvise only what they do not show, and say which part was improvised.
+2. **Measure from several photos; never guess a place** (GF-33). A photo used for paint is matched to the model first.
+3. **No square patches** (GF-32): a fill follows the real edges.
+4. **Not before RealityScan's tools are done** (GF-16: four builds on XMAS failed on December 24).
+5. One object at a time, before and after beside the photo. He gives PASS or FAIL. What cannot be fixed goes on the Unreal List.
