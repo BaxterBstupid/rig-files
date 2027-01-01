@@ -37,6 +37,8 @@
 
 **The order from here, January 1:** 10a, 10b (his words: "We should step back and run the other two meshes from a clean non meshed Sample. Do that next." The two mask uses never run), then 3, 3b, 0b, 5, 6, 4, 7, 8, 9, 11. The masks are made first and he sees them over their photos before anything is placed or built (GF-24). Shape first, then placing, then the glass, then the rest.
 
+**MASKING: EVERY TEST STANDS ALONE** (his rule, 2:22 PM, January 1: "These masking abilities have to be done independently of one another to see what the real image from the masking is."). Each starts from a clean December 29 Sample and carries only its own mask; masks are never stacked. Same chair box, same 736 photos, same recipe; each gets his own PASS or FAIL. **Cards:** 1, the AI-mask chair (spikes off, then two paints at 1.698 mm: masks on, masks off); 2, the control with no mask; 3, masks made from the cleaned chair; 4, window glass masks alone, then the placing test from the unplaced Sample.
+
 **A row is closed only by** a result he has seen (or, for a check, a result reported to him), with a ledger line. If a tool will not run, the reason goes in the row and he decides.
 
 ## The seven turned photos
