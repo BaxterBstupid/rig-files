@@ -4,6 +4,8 @@
 
 **BEST SO FAR: B with the MOSAICING paint** (`corner_pair_Bm.rsproj`, his word 6:10 PM, December 31: "The mosaicing looks best." A pick, not a PASS.) **NEXT: row 3, brightened copies; run card first, nothing starts without his GO.**
 
+**HIS RULE, 6:15 PM, December 31:** "We have to stay committed to using all of RS tools. No excuses." Every row below gets its trial. None is held in reserve, and none is skipped because an earlier one worked.
+
 **This is the only list to work from until Blender.** It replaces the schedule of December 31, the tools course v2, and "only if" for the tools in step list v9: every tool below gets its trial. Blender waits until this page is done.
 
 ## How each trial goes
@@ -22,6 +24,7 @@
 | 1 | Mosaicing paint | Paint | **Done, 10.3 min.** Same surface, same unwrap, one 8192 picture. Finer strokes on the red stocking, rug pattern comes through, speckled patch on the bag gone. Adds grain; the red on the post is smaller but sharper. Chair's shape unchanged | "The mosaicing looks best." **NEW BEST** |
 | 2 | Photo-consistency paint | Paint | **Done, 6.0 min.** Same marks. The stocking's name not readable, red smear down the post, white patches on the rug | Not picked: **DROPPED** |
 | 3 | Brightened copies | Surface | **NEXT.** Surface built from brightened copies, painted from the original photos with Mosaicing; same placing, box and 736 photos. Look first at the chair's dark frame | |
+| 3b | Quality map (`-calculateQualityTexture`) | Nothing; on a copy | Runs at the end of row 3's build, same four cameras | |
 | 4 | Masks on mirror and window glass | Surface and paint | | |
 | 5 | Rematch | Placing, then surface and paint | | |
 | 6 | Hand-placed points | Placing, then surface and paint | | |
@@ -29,12 +32,12 @@
 | 8 | More sensitive detection | Placing, then surface and paint | | |
 | 9 | Another lens model | Placing, then surface and paint | | |
 
-**Why this order:** the quick ones first. Paint takes minutes; a surface about a quarter of an hour; a whole-walk placing took about an hour and a half on December 29. Tools 5 to 9 are therefore about one each evening, or two in a full day.
+**The order from here:** 3, 3b, 0b, 5, 6, 4, 7, 8, 9. Shape first, then placing, then the glass, then the rest.
 
-**If 0b marks cameras in the corner,** 5 moves up to first.
+**A row is closed only by** a result he has seen (or, for a check, a result reported to him), with a ledger line. If a tool will not run, the reason goes in the row and he decides.
 
 ## The seven turned photos
 They helped shape and paint B. They are placed wrong, not blurred, and no photo is dropped for its look (GF-11). RealityScan's rematch (5) is the tool that can put them right. Whether they cause the ghost is not known.
 
 ## When we go to Blender
-When the board is full, or when he says so. The best image on the board goes, not the last one.
+When every row is closed, or when he says so. The best image on the board goes, not the last one.
