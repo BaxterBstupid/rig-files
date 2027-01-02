@@ -34,10 +34,10 @@
 | 10a | AI masking, used for SHAPE and PAINT, on the chair alone | Surface and paint | **OPEN, half done (January 1).** The chair stands free of wall and curtain. The AI kept all of the chair in 104 of 622 photos, part in 175, none in 343. Large-triangle selection took most spikes. He cleaned the edges by hand with the Lasso (`chair_by_hand_1.rsproj`, 57 cuts); one leg was cut through (204 triangles), the fourth leg was never built. **Left:** put that leg back, then two paints at 1.698 mm, masks on and masks off | No verdict yet |
 | 10b | AI masks for the PLACING | Placing | **Not to be run with these masks:** they black out a middle value of 98.6 % of each photo, walls and mantel with it. The placing test uses the window glass masks (row 4), subject to his word | |
 | 11 | 16-bit photos | Surface and paint | Our camera's photos are 8-bit, so what a 16-bit copy can add is not known. Not the 16-bit paint that crashed (GF-22) | as above |
-| 12 | Weight in texturing (`inpImageColorsWeight`): far or soft photos turned down | Paint | Added by his "Yes", 8:09 PM, January 1 | |
+| 12 | Weight in texturing (`inpImageColorsWeight`), BY DISTANCE: far photos turned down | Paint | Added by his "Yes", 8:09 PM, January 1. **Corrected 8:20 PM: not new.** Weights BY SHARPNESS ran on the whole room on December 26 (`tidy7_weights`, 458 sharp at 1.0, 226 at 0.5, 2,805 blurry at 0.15); his eye on it was never asked for again. By distance: not tried | |
 | 13 | Clipping box with the Lasso | Cleaning, by hand | Added, same word | |
 | 14 | Large triangles by exact size (`-selectLargeTrianglesAbs`, metres) | Cleaning | Added, same word. For the flaps the marginal filter left on B | |
-| 15 | Low-texture settings (`mvsLowTextureNoiseFactor`, `mvsLowTextureGroupingFactor`), one at a time | Surface | Added, same word | |
+| 15 | Low-texture settings (`mvsLowTextureNoiseFactor` RAISED for walls; `mvsLowTextureGroupingFactor` lowered for dark things), one at a time | Surface | Added, same word. **Corrected 8:20 PM:** the noise factor was tried LOWERED on December 28 with no change (GF-29). Raised, and the grouping factor, are not in the record | |
 
 **The order from here, January 1:** 10a, 10b (his words: "We should step back and run the other two meshes from a clean non meshed Sample. Do that next." The two mask uses never run), then 3, 3b, 0b, 5, 6, 4, 7, 8, 9, 11. The masks are made first and he sees them over their photos before anything is placed or built (GF-24). Shape first, then placing, then the glass, then the rest.
 
