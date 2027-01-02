@@ -22,3 +22,6 @@ Finding: the weak part is seeing where one object ends and the next begins, not 
 
 ## Object outlines (January 2, 12:30 PM), by his "Yes." to MobileSAM
 m1_sam.py. MobileSAM weights from ChaoningZhang/MobileSAM (Apache-2.0), not kept in this repo. Test on 4 photos, no object named: 85, 52, 49 and 78 objects outlined, about a minute a photo. Truck card (known answer): overlap 0.82 at 110.2 s, 0.64 at 182.5, 0.36 at 71.8, missed at 185.1. Outlines only; nothing built from them yet.
+
+## Object finder, 89 photos (January 2, 2:00 PM), by his GO
+Full report with the differences from the OUTSIDE protocol: OBJECT_FINDER_REPORT_2027-01-02.md in the repo's root. Short: 104 green numbers, of which 37 are whole objects by Claude's eye; clock found, truck card found under two numbers, blue vase missed. Nothing built.
