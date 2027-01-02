@@ -19,3 +19,6 @@ First version of step 2 missed the mantel: all cameras were near shelf height, s
 | s8_rects.py | Start from closed outlines in one photo, as rectangles; other photos vote on the distance | 39 outlines in 23 photos, 0 accepted. The photos are dark and grainy, so most outlines have gaps and never close |
 
 Finding: the weak part is seeing where one object ends and the next begins, not the measuring. By hand (mantel, truck card) the measuring worked.
+
+## Object outlines (January 2, 12:30 PM), by his "Yes." to MobileSAM
+m1_sam.py. MobileSAM weights from ChaoningZhang/MobileSAM (Apache-2.0), not kept in this repo. Test on 4 photos, no object named: 85, 52, 49 and 78 objects outlined, about a minute a photo. Truck card (known answer): overlap 0.82 at 110.2 s, 0.64 at 182.5, 0.36 at 71.8, missed at 185.1. Outlines only; nothing built from them yet.
