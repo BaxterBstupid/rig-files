@@ -34,10 +34,27 @@
 | 10a | AI masking, used for SHAPE and PAINT, on the chair alone | Surface and paint | **OPEN, half done (January 1).** The chair stands free of wall and curtain. The AI kept all of the chair in 104 of 622 photos, part in 175, none in 343. Large-triangle selection took most spikes. He cleaned the edges by hand with the Lasso (`chair_by_hand_1.rsproj`, 57 cuts); one leg was cut through (204 triangles), the fourth leg was never built. **Left:** put that leg back, then two paints at 1.698 mm, masks on and masks off | No verdict yet |
 | 10b | AI masks for the PLACING | Placing | **Not to be run with these masks:** they black out a middle value of 98.6 % of each photo, walls and mantel with it. The placing test uses the window glass masks (row 4), subject to his word | |
 | 11 | 16-bit photos | Surface and paint | Our camera's photos are 8-bit, so what a 16-bit copy can add is not known. Not the 16-bit paint that crashed (GF-22) | as above |
+| 12 | Weight in texturing (`inpImageColorsWeight`): far or soft photos turned down | Paint | Added by his "Yes", 8:09 PM, January 1 | |
+| 13 | Clipping box with the Lasso | Cleaning, by hand | Added, same word | |
+| 14 | Large triangles by exact size (`-selectLargeTrianglesAbs`, metres) | Cleaning | Added, same word. For the flaps the marginal filter left on B | |
+| 15 | Low-texture settings (`mvsLowTextureNoiseFactor`, `mvsLowTextureGroupingFactor`), one at a time | Surface | Added, same word | |
 
 **The order from here, January 1:** 10a, 10b (his words: "We should step back and run the other two meshes from a clean non meshed Sample. Do that next." The two mask uses never run), then 3, 3b, 0b, 5, 6, 4, 7, 8, 9, 11. The masks are made first and he sees them over their photos before anything is placed or built (GF-24). Shape first, then placing, then the glass, then the rest.
 
 **MASKING: EVERY TEST STANDS ALONE** (his rule, 2:22 PM, January 1: "These masking abilities have to be done independently of one another to see what the real image from the masking is."). Each starts from a clean December 29 Sample and carries only its own mask; masks are never stacked. Same chair box, same 736 photos, same recipe; each gets his own PASS or FAIL. **Cards:** 1, the AI-mask chair (spikes off, then two paints at 1.698 mm: masks on, masks off); 2, the control with no mask; 3, masks made from the cleaned chair; 4, window glass masks alone, then the placing test from the unplaced Sample.
+
+**THE METHOD (the tally chat's proposal, January 1, 8:10 PM; he has not ruled).** RealityScan works in four stages, and a change in one undoes every stage after it. So the tools are run by stage, and a stage is settled before the next begins.
+
+| Stage | Tools (rows) | Settled when |
+|---|---|---|
+| 1. Cameras | 0b misalignment, 5 rematch, 6 points, 7 directions, 8 detection, 9 lens, 4 glass masks for placing | The finder's offsets stop falling and no marked camera sees the corner |
+| 2. Shape | 10a and the masking cards, 3 brightened copies, 15 low-texture, LiDAR for walls (open by his canon) | The Solid view has no new gain |
+| 3. Cleaning | 14 exact-size triangles, 13 clipping box and Lasso, Close Holes, Smooth | He calls the outline clean |
+| 4. Paint | 12 weights, masks on or off, 3b quality map, photo-consistency again, 11 16-bit | He picks the best |
+
+Every test: (1) name the fault and the photo that shows it; (2) write the forecast; (3) change one thing; (4) run the fault finder on the same eight cameras, four he knows and four never used to tune anything; (5) his eye; (6) log it. **Once, before stage 1:** build B twice with nothing changed, so we know how much the finder moves by itself. A gain smaller than that is not a gain.
+
+**Where:** the corner for all four stages; stage 1 acts on the whole walk anyway. Then one different spot with the same recipe and no changes. Then the whole room, once.
 
 **A row is closed only by** a result he has seen (or, for a check, a result reported to him), with a ledger line. If a tool will not run, the reason goes in the row and he decides.
 
