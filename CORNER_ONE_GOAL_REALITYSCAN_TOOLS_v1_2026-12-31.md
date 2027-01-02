@@ -2,7 +2,7 @@
 
 **His plan, 5:32 PM, in his words:** "our goals here until we go to Blender are to use the RS tools to get a better image. Corner is a good example of a complex Sample that we can experiment on. The plan forward: let B finish, then begin to utilize all the tools that RS has."
 
-**BEST SO FAR: B with the MOSAICING paint** (`corner_pair_Bm.rsproj`, his word 6:10 PM, December 31: "The mosaicing looks best." A pick, not a PASS.) **NEXT, January 1, 6:30 PM: finish row 10a, the chair.** Nothing starts without his GO.
+**BEST SO FAR: B with the MOSAICING paint** (`corner_pair_Bm.rsproj`, his word 6:10 PM, December 31: "The mosaicing looks best." A pick, not a PASS.) **NEXT, his order of 6:37 PM, January 1:** "First we look at the chair with the hand work, then we continue with the tools." So: the hand-cleaned chair shown in the corner (a look, not a PASS or FAIL), then row 10a finished, then the rest of the board. Nothing starts without his GO.
 
 **HIS RULE, 6:15 PM, December 31:** "We have to stay committed to using all of RS tools. No excuses." Every row below gets its trial. None is held in reserve, and none is skipped because an earlier one worked.
 
@@ -22,7 +22,7 @@
 | 0a | Turn check on B | Nothing; reads only | **Done.** Half within 1.2 degrees; no stretch over 6. 7 of the 736 near photos are 18 to 20 degrees off, one burst at 60.3 to 60.6 s | |
 | 0b | Misalignment detection on B | Nothing; reads only | **Not read.** Whether it marks the seven photos is not known. Goes with row 5's card | |
 | 1 | Mosaicing paint | Paint | **Done, 10.3 min.** Same surface, same unwrap, one 8192 picture. Finer strokes on the red stocking, rug pattern comes through, speckled patch on the bag gone. Adds grain; the red on the post is smaller but sharper. Chair's shape unchanged | "The mosaicing looks best." **NEW BEST** |
-| 2 | Photo-consistency paint | Paint | **Done, 6.0 min.** Same marks. The stocking's name not readable, red smear down the post, white patches on the rug | Not picked: **DROPPED** |
+| 2 | Photo-consistency paint | Paint | **Done, 6.0 min.** Same marks. The stocking's name not readable, red smear down the post, white patches on the rug | "For now we can drop photo consistency until an opportunity arises." (6:37 PM, January 1). **SET ASIDE, not failed.** Chances: an object painted alone, or after the rematch |
 | 3 | Brightened copies | Surface | **OPEN, half done (night of December 31). Waits behind 10a and 10b by his word of January 1.** First try was not a test (old depth maps reused, painted from the copies). Second try: **the surface is built and is new** (588,218 triangles, 29.4 m2; B 572,568, 36.2 m2; median 3.8 mm from B) and saved as `corner_bright2_surface.rsproj`; the paint failed at once ("Invalid or corrupted input data", cause not known), so he has not seen it. **Tally chat's proposal:** on a copy, set the shape layer of the 736 photos back to the originals, then paint with the Mosaicing file that worked on B. Plan as set: surface built from brightened copies, painted from the original photos with Mosaicing; same placing, box and 736 photos. Look first at the chair's dark frame | |
 | 3b | Quality map (`-calculateQualityTexture`) | Nothing; on a copy | Runs at the end of row 3's build, same four cameras | |
 | 4 | Our own masks on the window glass (no mirror, by his word) | Surface and paint | | |
