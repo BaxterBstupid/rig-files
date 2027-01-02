@@ -11,3 +11,11 @@ Nothing is named or picked by hand. Runs in Claude's session on exported files o
 | 5 Flat pieces | s6_flats.py | FAILS. 173 proposed, 14 accepted, most of them curtain or window |
 
 First version of step 2 missed the mantel: all cameras were near shelf height, so a line alone does not give depth. Fixed by using the edge's ends (corners).
+
+## Step 5, two more tries (January 2, afternoon). Both FAIL, measured; his eye was not asked
+| Try | The one change | Result |
+|---|---|---|
+| s7_closed.py | A piece only where 3D edges close on all four sides | 1 shape found, 0 accepted. The edges' depths are not exact enough to meet at corners |
+| s8_rects.py | Start from closed outlines in one photo, as rectangles; other photos vote on the distance | 39 outlines in 23 photos, 0 accepted. The photos are dark and grainy, so most outlines have gaps and never close |
+
+Finding: the weak part is seeing where one object ends and the next begins, not the measuring. By hand (mantel, truck card) the measuring worked.
