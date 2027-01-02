@@ -23,6 +23,18 @@
 | Mirror | Blank, by his word | Ruled |
 | Curtains, garland, other soft things | Not known | Not tried |
 
+## First readings (share of spots marked, B's surface, December 31's paints)
+| Camera | Mosaicing | Photo-consistency |
+|---|---|---|
+| 1, chair side | 14.1 % | 16.6 % |
+| 2 | 27.2 % | **16.9 %** |
+| 3 | 11.6 % | **7.9 %** |
+| Close on the stockings | 14.3 % | 45.9 % |
+| All four together | 16.9 % | 25.5 % |
+
+So the finder agrees with his pick over all, and mostly because of the close camera; on cameras 2 and 3 it puts photo-consistency first. Not explained yet.
+Controls: a photo against itself 0 %; against another camera's photo 87 %.
+
 ## What the finder cannot do yet
 - It has been run on four cameras of one corner. Its limits were set by hand, not learned.
 - It cannot judge where the photo is blown out (it missed the flap on the white wall).
