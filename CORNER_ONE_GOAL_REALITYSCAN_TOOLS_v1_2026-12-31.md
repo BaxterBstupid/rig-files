@@ -2,7 +2,7 @@
 
 **His plan, 5:32 PM, in his words:** "our goals here until we go to Blender are to use the RS tools to get a better image. Corner is a good example of a complex Sample that we can experiment on. The plan forward: let B finish, then begin to utilize all the tools that RS has."
 
-**BEST SO FAR: B with the MOSAICING paint** (`corner_pair_Bm.rsproj`, his word 6:10 PM, December 31: "The mosaicing looks best." A pick, not a PASS.) **NEXT: row 3, brightened copies; run card first, nothing starts without his GO.**
+**BEST SO FAR: B with the MOSAICING paint** (`corner_pair_Bm.rsproj`, his word 6:10 PM, December 31: "The mosaicing looks best." A pick, not a PASS.) **NEXT, January 1, 6:30 PM: finish row 10a, the chair.** Nothing starts without his GO.
 
 **HIS RULE, 6:15 PM, December 31:** "We have to stay committed to using all of RS tools. No excuses." Every row below gets its trial. None is held in reserve, and none is skipped because an earlier one worked.
 
@@ -31,8 +31,8 @@
 | 7 | A direction for each photo | Placing, then surface and paint | | |
 | 8 | More sensitive detection | Placing, then surface and paint | | |
 | 9 | Another lens model | Placing, then surface and paint | | |
-| 10a | AI masking, used for the PAINT only | Paint | **NEXT.** From the placed Sample with no mesh. One surface, painted twice: masks off, masks on | "Put AI masking 16 bit photos on the list." (January 1) |
-| 10b | AI masking, used for the PLACING only | Placing, then surface and paint | After 10a. From the unplaced Sample. Placing check before any build | as above |
+| 10a | AI masking, used for SHAPE and PAINT, on the chair alone | Surface and paint | **OPEN, half done (January 1).** The chair stands free of wall and curtain. The AI kept all of the chair in 104 of 622 photos, part in 175, none in 343. Large-triangle selection took most spikes. He cleaned the edges by hand with the Lasso (`chair_by_hand_1.rsproj`, 57 cuts); one leg was cut through (204 triangles), the fourth leg was never built. **Left:** put that leg back, then two paints at 1.698 mm, masks on and masks off | No verdict yet |
+| 10b | AI masks for the PLACING | Placing | **Not to be run with these masks:** they black out a middle value of 98.6 % of each photo, walls and mantel with it. The placing test uses the window glass masks (row 4), subject to his word | |
 | 11 | 16-bit photos | Surface and paint | Our camera's photos are 8-bit, so what a 16-bit copy can add is not known. Not the 16-bit paint that crashed (GF-22) | as above |
 
 **The order from here, January 1:** 10a, 10b (his words: "We should step back and run the other two meshes from a clean non meshed Sample. Do that next." The two mask uses never run), then 3, 3b, 0b, 5, 6, 4, 7, 8, 9, 11. The masks are made first and he sees them over their photos before anything is placed or built (GF-24). Shape first, then placing, then the glass, then the rest.
