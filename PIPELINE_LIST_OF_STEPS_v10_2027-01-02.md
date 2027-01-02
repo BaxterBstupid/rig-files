@@ -1,6 +1,6 @@
-# THE PIPELINE: LIST OF STEPS (v10 DRAFT, 2027-01-02)
+# THE PIPELINE: LIST OF STEPS (v10, 2027-01-02)
 
-**DRAFT. Not in force until the operator passes it.** v10 places the PHOTO CHECK AND STRAIGHTEN SYSTEM in the steps, and enters his rulings of January 1 and 2. Everything else is v9. Written by the tally chat; the ledger read to line 2,851.
+**IN FORCE. His words, January 2, 12:03 PM: "I really like the fact that its used 3 times, kudos for that. For right now this looks like a logical pipeline. PASS."** The PASS is on the order of the steps and on the system coming in at three places. It is not a PASS on any picture, and the questions under WAITING FOR YOUR WORD stay open. v10 places the PHOTO CHECK AND STRAIGHTEN SYSTEM in the steps, and enters his rulings of January 1 and 2. Everything else is v9. Written by the tally chat; the ledger read to line 2,851.
 
 ## THE FRAMEWORK: FIND, MEASURE, REPLACE, RETURN, JUDGE
 The system is not one step. It comes in at three places, and the photo is the answer key each time.
@@ -36,8 +36,8 @@ The system is not one step. It comes in at three places, and the photo is the an
 | **Turn check** (turn_check_v1.py) | 4b | **EVERY placing** | Work chat; reads only | A stretch over 6 degrees stops the work |
 | **Camera Relations** (RealityScan) | 4b | **EVERY placing.** PASS as a step, January 2 | Work chat, in the window; reads only | Shows photos weakly tied together, and thin coverage |
 | **Misalignment detection** (RealityScan) | 4b | **HOLD,** his word, January 2 | | |
-| **Can the photos see it** (occ.py) | 4b | **PROPOSED** for every object or corner | Tally chat; reads only | Photos with a wall in the way are listed |
-| **Photo against model** (pose.py) | 5b | **PROPOSED** for every surface | Tally chat; reads only | A photo that is steadily off goes back to 4c |
+| **Can the photos see it** (occ.py) | 4b | **STEP** in v10, for every object or corner | Tally chat; reads only | Photos with a wall in the way are listed |
+| **Photo against model** (pose.py) | 5b | **STEP** in v10, for every surface | Tally chat; reads only | A photo that is steadily off goes back to 4c |
 | **Straighten system** (straighten_system_v1) | 8, second | **BEING BUILT** | Tally chat makes it, work chat imports it | His eye |
 | **Rematch** (Force component rematch) | 4c, first | **ONLY IF** a check at 4b fails near the object | Work chat, by a line, on his word | The same checks, run again |
 | **Hand-placed points** (control points) | 4c, second | **ONLY IF** the rematch did not mend it | Work chat gives the spots; he clicks, or a file does | The same checks, run again |
@@ -108,7 +108,7 @@ The system is not one step. It comes in at three places, and the photo is the an
 | **Turn check** (turn_check_v1.py) | no stretch over 6 degrees | median 1.5, largest single photo 9.1 (12-24) |
 | **Camera Relations** (window). STEP by his word | photos tied to no group; thin sides | read January 2 at the settings as found: most photos tied to no group, so the settings need work |
 | **Misalignment detection** | HOLD by his word | looked at January 2 |
-| **Can the photos see it** (proposed) | photos with a wall between them and the box | 119 of 736 cannot see the corner |
+| **Can the photos see it** | photos with a wall between them and the box | 119 of 736 cannot see the corner |
 
 One piece and a small average error prove nothing (GF-04, and build C).
 **STOP unless:** he has seen the check. A stretch over 6 degrees stops the work.
@@ -129,7 +129,7 @@ One piece and a small average error prove nothing (GF-04, and build C).
 **STOP unless:** the box and every switch are read back from the saved project.
 
 ## 5b. CHECK THE SURFACE AGAINST THE PHOTOS
-**Do (proposed):** draw the model from each photo's own place and lay it over the photo. **All of a photo off the same way:** the camera is off; back to 4c. **Only one spot off:** the shape is wrong; it goes on the fault list for step 8. XMAS: 84 of 736 photos shifted, still open.
+**Do:** draw the model from each photo's own place and lay it over the photo. **All of a photo off the same way:** the camera is off; back to 4c. **Only one spot off:** the shape is wrong; it goes on the fault list for step 8. XMAS: 84 of 736 photos shifted, still open.
 **Also, look for thin spots:** the mesh quality paint, saved under its own name. **Mark:** NOT YET.
 
 ## 6. CLEAN, THEN PAINT
